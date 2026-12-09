@@ -1,0 +1,234 @@
+[
+ {
+  "id": "P1",
+  "set": "P",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "10 Feb",
+   "id": "10 Feb"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    341.26,
+    497.87,
+    612.3,
+    657.06,
+    550.74,
+    475.66
+   ],
+   "clr": [
+    501.57,
+    629.5,
+    701.35,
+    712.03,
+    660.81,
+    551.27
+   ],
+   "h2": [
+    11.92,
+    17.47,
+    21.68,
+    22.65,
+    19.36,
+    17.07
+   ]
+  },
+  "now": {
+   "ghi": 475.66,
+   "cloud": 23.37,
+   "t2m": 17.87,
+   "ws10m": 2.88,
+   "rh2m": 70.71,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 17.07,
+   "p_kw": 890.3
+  },
+  "next": {
+   "clr_ghi": 391.34,
+   "sun_elev": 24.29
+  },
+  "ai": {
+   "pred_h2": 11.94,
+   "rec": "RUN",
+   "q10": 10.38,
+   "q90": 14.1,
+   "shap_base": 9.27,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 17.07,
+     "shap": 3.67
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -2.18
+    },
+    {
+     "feature": "cloud",
+     "label_id": "Tutupan awan",
+     "label_en": "Cloud cover",
+     "value": 23.37,
+     "shap": 1.25
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 391.34,
+     "shap": -0.68
+    },
+    {
+     "feature": "t2m",
+     "label_id": "Suhu udara",
+     "label_en": "Air temperature",
+     "value": 17.87,
+     "shap": 0.55
+    }
+   ]
+  },
+  "threshold_h2": 6.6,
+  "truth": {
+   "h2_next": 11.67,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.81,
+  "source_time_local": "2023-02-10 14:00:00"
+ },
+ {
+  "id": "P2",
+  "set": "P",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "11 Nov",
+   "id": "11 Nov"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    318.74,
+    514.12,
+    370.48,
+    370.74,
+    249.84,
+    155.18
+   ],
+   "clr": [
+    632.32,
+    672.78,
+    652.11,
+    571.77,
+    437.5,
+    259.51
+   ],
+   "h2": [
+    9.86,
+    17.49,
+    11.73,
+    12.26,
+    8.03,
+    5.18
+   ]
+  },
+  "now": {
+   "ghi": 155.18,
+   "cloud": 45.06,
+   "t2m": 23.65,
+   "ws10m": 1.87,
+   "rh2m": 79.95,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 5.18,
+   "p_kw": 308.49
+  },
+  "next": {
+   "clr_ghi": 57.92,
+   "sun_elev": 5.56
+  },
+  "ai": {
+   "pred_h2": 1.39,
+   "rec": "STANDBY",
+   "q10": 0.31,
+   "q90": 1.93,
+   "shap_base": 9.27,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 57.92,
+     "shap": -3.4
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 5.18,
+     "shap": -2.56
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -1.02
+    },
+    {
+     "feature": "ghi",
+     "label_id": "Radiasi matahari saat ini",
+     "label_en": "Current solar radiation",
+     "value": 155.18,
+     "shap": -0.7
+    },
+    {
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 5.56,
+     "shap": -0.56
+    }
+   ]
+  },
+  "threshold_h2": 6.6,
+  "truth": {
+   "h2_next": 1.07,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.79,
+  "source_time_local": "2023-11-11 15:00:00"
+ }
+]

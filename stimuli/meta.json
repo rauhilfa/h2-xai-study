@@ -1,0 +1,151 @@
+{
+ "version": "stimuli_h2_v1",
+ "seed": 2027,
+ "synthetic_test": true,
+ "sites": {
+  "egypt": {
+   "name": "Shibin El Kom, Menofia",
+   "country": "Egypt",
+   "lat": 30.5585,
+   "lon": 31.0118,
+   "alt": 15,
+   "tz": "Etc/GMT-2"
+  },
+  "indonesia": {
+   "name": "Jakarta",
+   "country": "Indonesia",
+   "lat": -6.1937,
+   "lon": 106.8794,
+   "alt": 10,
+   "tz": "Etc/GMT-7"
+  }
+ },
+ "years": {
+  "train": [
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "val": [
+   2023
+  ],
+  "test": [
+   2024
+  ]
+ },
+ "electrolyzer": {
+  "rated_kw": 1250,
+  "min_load_kw": 67.12971233742634,
+  "h2_rated_kgph": 24.04,
+  "curve_source": "NREL MW-scale electrolysis, historical solar PV (DOI 10.7799/3372313)",
+  "curve_validation": {
+   "r2": 1.0,
+   "mae_kgph": 0.025,
+   "mape_pct": 0.35,
+   "split": "eksperimen uji: ['solarPV-430kW_25_2x']",
+   "n_test_min": 360
+  }
+ },
+ "pv": {
+  "kwp": 1625.0,
+  "loss": 0.14,
+  "model": "pvlib Hay-Davies + Faiman + PVWatts"
+ },
+ "task": {
+  "threshold_h2_kgph": 6.598,
+  "target_load_frac": 0.3
+ },
+ "model": {
+  "features": [
+   "ghi",
+   "ghi_lag1",
+   "ghi_lag2",
+   "ghi_lag3",
+   "ghi_diff1",
+   "csi",
+   "csi_lag1",
+   "dni",
+   "dhi",
+   "cloud",
+   "cloud_diff1",
+   "t2m",
+   "ws10m",
+   "rh2m",
+   "precip",
+   "h2_now",
+   "clr_next",
+   "elev_next",
+   "hour_sin",
+   "hour_cos",
+   "doy_sin",
+   "doy_cos",
+   "site_id"
+  ],
+  "test_metrics": {
+   "all": {
+    "lightgbm": {
+     "MAE": 1.2689622460522496,
+     "RMSE": 1.7360543512002438,
+     "nMAE_pct": 5.278543017171673,
+     "R2": 0.9160447973100465,
+     "decision_acc": 0.9253516047601875
+    },
+    "smart_persistence": {
+     "MAE": 1.7411730982962756,
+     "RMSE": 2.2586676847065434,
+     "nMAE_pct": 7.242813667854811,
+     "R2": 0.8578896674049927,
+     "decision_acc": 0.9013102536362544
+    }
+   },
+   "egypt": {
+    "lightgbm": {
+     "MAE": 1.2917420953417262,
+     "RMSE": 1.7595581493361276,
+     "nMAE_pct": 5.373301088007327,
+     "R2": 0.923498517676331,
+     "decision_acc": 0.9496611810261375
+    },
+    "smart_persistence": {
+     "MAE": 1.8780384569958974,
+     "RMSE": 2.4033932705667036,
+     "nMAE_pct": 7.812136896898174,
+     "R2": 0.8572709798663573,
+     "decision_acc": 0.920619554695063
+    }
+   },
+   "indonesia": {
+    "lightgbm": {
+     "MAE": 1.2464816305126944,
+     "RMSE": 1.7125430760337328,
+     "nMAE_pct": 5.18502967857771,
+     "R2": 0.8853389045099209,
+     "decision_acc": 0.9013613565798901
+    },
+    "smart_persistence": {
+     "MAE": 1.606105588827243,
+     "RMSE": 2.106115678837946,
+     "nMAE_pct": 6.680969010007383,
+     "R2": 0.8265806633069811,
+     "decision_acc": 0.8822545975638882
+    }
+   }
+  },
+  "interval": {
+   "nominal": 0.8,
+   "conformal_q": 0.0996977448549422,
+   "test_coverage": 0.7990143046039188
+  }
+ },
+ "stimuli": {
+  "n": 36,
+  "n_wrong": 9,
+  "ai_accuracy": 0.75
+ },
+ "versions": {
+  "pvlib": "0.16.1",
+  "lightgbm": "4.7.0",
+  "shap": "0.54.1"
+ }
+}
