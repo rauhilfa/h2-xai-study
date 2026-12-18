@@ -1,7 +1,7 @@
 {
  "version": "stimuli_h2_v1",
  "seed": 2027,
- "synthetic_test": true,
+ "synthetic_test": false,
  "sites": {
   "egypt": {
    "name": "Shibin El Kom, Menofia",
@@ -36,15 +36,15 @@
  },
  "electrolyzer": {
   "rated_kw": 1250,
-  "min_load_kw": 67.12971233742634,
-  "h2_rated_kgph": 24.04,
+  "min_load_kw": 99.0,
+  "h2_rated_kgph": 23.356,
   "curve_source": "NREL MW-scale electrolysis, historical solar PV (DOI 10.7799/3372313)",
   "curve_validation": {
-   "r2": 1.0,
-   "mae_kgph": 0.025,
-   "mape_pct": 0.35,
-   "split": "eksperimen uji: ['solarPV-430kW_25_2x']",
-   "n_test_min": 360
+   "r2": 0.9947,
+   "mae_kgph": 0.171,
+   "mape_pct": 4.12,
+   "split": "eksperimen uji: ['solarPV-430kW_25_2x.csv']",
+   "n_test_min": 550
   }
  },
  "pv": {
@@ -53,7 +53,7 @@
   "model": "pvlib Hay-Davies + Faiman + PVWatts"
  },
  "task": {
-  "threshold_h2_kgph": 6.598,
+  "threshold_h2_kgph": 7.69,
   "target_load_frac": 0.3
  },
  "model": {
@@ -85,57 +85,57 @@
   "test_metrics": {
    "all": {
     "lightgbm": {
-     "MAE": 1.2689622460522496,
-     "RMSE": 1.7360543512002438,
-     "nMAE_pct": 5.278543017171673,
-     "R2": 0.9160447973100465,
-     "decision_acc": 0.9253516047601875
+     "MAE": 0.6452646539182539,
+     "RMSE": 1.0149051067580905,
+     "nMAE_pct": 2.7627877013296245,
+     "R2": 0.9762087998849148,
+     "decision_acc": 0.9692270705613656
     },
     "smart_persistence": {
-     "MAE": 1.7411730982962756,
-     "RMSE": 2.2586676847065434,
-     "nMAE_pct": 7.242813667854811,
-     "R2": 0.8578896674049927,
-     "decision_acc": 0.9013102536362544
+     "MAE": 1.2897119787388966,
+     "RMSE": 1.9751230140563054,
+     "nMAE_pct": 5.522075897820255,
+     "R2": 0.9098939870513887,
+     "decision_acc": 0.957927635533117
     }
    },
    "egypt": {
     "lightgbm": {
-     "MAE": 1.2917420953417262,
-     "RMSE": 1.7595581493361276,
-     "nMAE_pct": 5.373301088007327,
-     "R2": 0.923498517676331,
-     "decision_acc": 0.9496611810261375
+     "MAE": 0.5298955139307182,
+     "RMSE": 0.9210469312205726,
+     "nMAE_pct": 2.2688191581356882,
+     "R2": 0.9821812875177567,
+     "decision_acc": 0.9859632139399807
     },
     "smart_persistence": {
-     "MAE": 1.8780384569958974,
-     "RMSE": 2.4033932705667036,
-     "nMAE_pct": 7.812136896898174,
-     "R2": 0.8572709798663573,
-     "decision_acc": 0.920619554695063
+     "MAE": 1.15295206440327,
+     "RMSE": 1.8378961313492759,
+     "nMAE_pct": 4.936519867334151,
+     "R2": 0.9290496197001054,
+     "decision_acc": 0.9639399806389157
     }
    },
    "indonesia": {
     "lightgbm": {
-     "MAE": 1.2464816305126944,
-     "RMSE": 1.7125430760337328,
-     "nMAE_pct": 5.18502967857771,
-     "R2": 0.8853389045099209,
-     "decision_acc": 0.9013613565798901
+     "MAE": 0.7591183167862973,
+     "RMSE": 1.0997047079891102,
+     "nMAE_pct": 3.25026752470611,
+     "R2": 0.957605595623359,
+     "decision_acc": 0.9527107714353953
     },
     "smart_persistence": {
-     "MAE": 1.606105588827243,
-     "RMSE": 2.106115678837946,
-     "nMAE_pct": 6.680969010007383,
-     "R2": 0.8265806633069811,
-     "decision_acc": 0.8822545975638882
+     "MAE": 1.4246754289502197,
+     "RMSE": 2.101781699020454,
+     "nMAE_pct": 6.0999401247055145,
+     "R2": 0.8451427361042531,
+     "decision_acc": 0.9519942679722952
     }
    }
   },
   "interval": {
    "nominal": 0.8,
-   "conformal_q": 0.0996977448549422,
-   "test_coverage": 0.7990143046039188
+   "conformal_q": 0.07043146862022516,
+   "test_coverage": 0.8073085707416757
   }
  },
  "stimuli": {
@@ -145,7 +145,7 @@
  },
  "versions": {
   "pvlib": "0.16.1",
-  "lightgbm": "4.7.0",
+  "lightgbm": "4.6.0",
   "shap": "0.54.1"
  }
 }

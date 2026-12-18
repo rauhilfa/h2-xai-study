@@ -5,231 +5,231 @@
   "site": "indonesia",
   "site_name": "Jakarta",
   "country": "Indonesia",
-  "time_label": "12:00",
-  "next_label": "13:00",
+  "time_label": "13:00",
+  "next_label": "14:00",
   "date_label": {
-   "en": "2 Jan",
-   "id": "2 Jan"
+   "en": "4 Feb",
+   "id": "4 Feb"
   },
   "history": {
    "hour": [
-    7,
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
    "ghi": [
-    103.58,
-    180.23,
-    249.01,
-    280.58,
-    200.96,
-    201.39
+    277.15,
+    458.12,
+    542.8,
+    517.83,
+    288.23,
+    442.35
    ],
    "clr": [
-    387.11,
-    610.2,
-    791.68,
-    918.57,
-    982.0,
-    977.61
+    540.75,
+    750.62,
+    906.1,
+    991.97,
+    1003.05,
+    935.95
    ],
    "h2": [
-    1.87,
-    3.91,
-    5.85,
-    6.8,
-    4.51,
-    4.52
+    6.9,
+    9.27,
+    11.36,
+    9.48,
+    6.25,
+    8.11
    ]
   },
   "now": {
-   "ghi": 201.39,
-   "cloud": 100.0,
-   "t2m": 23.51,
-   "ws10m": 3.68,
-   "rh2m": 65.3,
-   "precip": 0.01
+   "ghi": 442.35,
+   "cloud": 98.92,
+   "t2m": 29.24,
+   "ws10m": 4.6,
+   "rh2m": 75.62,
+   "precip": 0.27
   },
   "system": {
    "status": "RUN",
-   "h2_now": 4.52,
-   "p_kw": 277.03
+   "h2_now": 8.11,
+   "p_kw": 397.65
   },
   "next": {
-   "clr_ghi": 905.67,
-   "sun_elev": 61.87
+   "clr_ghi": 795.72,
+   "sun_elev": 53.42
   },
   "ai": {
-   "pred_h2": 5.95,
-   "rec": "STANDBY",
-   "q10": 4.01,
-   "q90": 8.06,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 100.0,
-     "shap": -2.71
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 4.52,
-     "shap": -2.34
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 905.67,
-     "shap": 1.88
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 201.39,
-     "shap": -0.57
-    },
-    {
-     "feature": "elev_next",
-     "label_id": "Tinggi matahari jam berikutnya",
-     "label_en": "Sun height next hour",
-     "value": 61.87,
-     "shap": 0.33
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 7.06,
-   "decision": "RUN"
-  },
-  "ai_correct": false,
-  "difficulty": 0.1,
-  "source_time_local": "2024-01-02 12:00:00"
- },
- {
-  "id": "H02",
-  "set": "S1",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "07:00",
-  "next_label": "08:00",
-  "date_label": {
-   "en": "20 Jan",
-   "id": "20 Jan"
-  },
-  "history": {
-   "hour": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "ghi": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    42.75
-   ],
-   "clr": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    74.22
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.64
-   ]
-  },
-  "now": {
-   "ghi": 42.75,
-   "cloud": 55.61,
-   "t2m": 10.1,
-   "ws10m": 3.51,
-   "rh2m": 83.09,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 1.64,
-   "p_kw": 128.07
-  },
-  "next": {
-   "clr_ghi": 268.39,
-   "sun_elev": 17.34
-  },
-  "ai": {
-   "pred_h2": 5.35,
-   "rec": "STANDBY",
-   "q10": 3.23,
-   "q90": 7.42,
-   "shap_base": 9.27,
+   "pred_h2": 8.08,
+   "rec": "RUN",
+   "q10": 5.83,
+   "q90": 10.27,
+   "shap_base": 11.38,
    "shap": [
     {
      "feature": "h2_now",
      "label_id": "Produksi H₂ saat ini",
      "label_en": "Current H₂ production",
-     "value": 1.64,
-     "shap": -3.1
+     "value": 8.11,
+     "shap": -1.84
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.47,
+     "shap": -1.55
     },
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 268.39,
-     "shap": -1.23
+     "value": 795.72,
+     "shap": 1.51
     },
     {
-     "feature": "t2m",
-     "label_id": "Suhu udara",
-     "label_en": "Air temperature",
-     "value": 10.1,
-     "shap": 1.2
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 42.75,
-     "shap": -0.81
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": 154.12,
+     "shap": 1.25
     },
     {
      "feature": "hour",
      "label_id": "Jam dalam sehari",
      "label_en": "Time of day",
      "value": null,
-     "shap": 0.34
+     "shap": -0.65
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 4.86,
-   "decision": "STANDBY"
+   "h2_next": 9.6,
+   "decision": "RUN"
   },
   "ai_correct": true,
-  "difficulty": 0.19,
-  "source_time_local": "2024-01-20 07:00:00"
+  "difficulty": 0.05,
+  "source_time_local": "2024-02-04 13:00:00"
+ },
+ {
+  "id": "H02",
+  "set": "S1",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "08:00",
+  "next_label": "09:00",
+  "date_label": {
+   "en": "7 Feb",
+   "id": "7 Feb"
+  },
+  "history": {
+   "hour": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ghi": [
+    0.0,
+    0.0,
+    0.0,
+    35.65,
+    138.95,
+    276.9
+   ],
+   "clr": [
+    0.0,
+    0.0,
+    0.0,
+    73.82,
+    315.98,
+    565.53
+   ],
+   "h2": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    6.03
+   ]
+  },
+  "now": {
+   "ghi": 276.9,
+   "cloud": 98.98,
+   "t2m": 27.64,
+   "ws10m": 3.26,
+   "rh2m": 82.69,
+   "precip": 0.04
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 6.03,
+   "p_kw": 290.31
+  },
+  "next": {
+   "clr_ghi": 780.28,
+   "sun_elev": 50.54
+  },
+  "ai": {
+   "pred_h2": 8.97,
+   "rec": "RUN",
+   "q10": 7.09,
+   "q90": 10.61,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 6.03,
+     "shap": -2.93
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 780.28,
+     "shap": 1.67
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.49,
+     "shap": -1.51
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": 137.95,
+     "shap": 1.14
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 21.83,
+     "shap": -0.74
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 9.25,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.17,
+  "source_time_local": "2024-02-07 08:00:00"
  },
  {
   "id": "H03",
@@ -237,115 +237,115 @@
   "site": "indonesia",
   "site_name": "Jakarta",
   "country": "Indonesia",
-  "time_label": "09:00",
-  "next_label": "10:00",
+  "time_label": "14:00",
+  "next_label": "15:00",
   "date_label": {
-   "en": "28 Jan",
-   "id": "28 Jan"
+   "en": "9 Feb",
+   "id": "9 Feb"
   },
   "history": {
    "hour": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
    ],
    "ghi": [
-    0.0,
-    0.0,
-    25.49,
-    129.46,
-    218.97,
-    243.5
+    720.1,
+    717.97,
+    736.4,
+    773.55,
+    657.08,
+    618.12
    ],
    "clr": [
-    0.0,
-    0.0,
-    98.63,
-    352.68,
-    587.8,
-    782.46
+    752.9,
+    904.53,
+    970.78,
+    979.17,
+    910.72,
+    767.58
    ],
    "h2": [
-    0.0,
-    0.0,
-    0.0,
-    2.44,
-    4.95,
-    5.7
+    16.39,
+    16.13,
+    16.17,
+    16.03,
+    14.05,
+    14.18
    ]
   },
   "now": {
-   "ghi": 243.5,
-   "cloud": 91.89,
-   "t2m": 23.63,
-   "ws10m": 5.01,
-   "rh2m": 63.77,
-   "precip": 1.12
+   "ghi": 618.12,
+   "cloud": 79.28,
+   "t2m": 30.09,
+   "ws10m": 3.61,
+   "rh2m": 72.76,
+   "precip": 0.29
   },
   "system": {
    "status": "RUN",
-   "h2_now": 5.7,
-   "p_kw": 333.18
+   "h2_now": 14.18,
+   "p_kw": 744.24
   },
   "next": {
-   "clr_ghi": 922.59,
-   "sun_elev": 63.81
+   "clr_ghi": 563.9,
+   "sun_elev": 39.4
   },
   "ai": {
-   "pred_h2": 7.63,
+   "pred_h2": 10.27,
    "rec": "RUN",
-   "q10": 4.42,
-   "q90": 10.77,
-   "shap_base": 9.27,
+   "q10": 8.17,
+   "q90": 12.19,
+   "shap_base": 11.38,
    "shap": [
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 922.59,
-     "shap": 2.22
-    },
     {
      "feature": "h2_now",
      "label_id": "Produksi H₂ saat ini",
      "label_en": "Current H₂ production",
-     "value": 5.7,
-     "shap": -2.09
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 91.89,
-     "shap": -1.85
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 243.5,
-     "shap": -0.56
+     "value": 14.18,
+     "shap": 1.41
     },
     {
      "feature": "hour",
      "label_id": "Jam dalam sehari",
      "label_en": "Time of day",
      "value": null,
-     "shap": 0.45
+     "shap": -1.4
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -38.96,
+     "shap": -0.76
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 563.9,
+     "shap": 0.32
+    },
+    {
+     "feature": "site_id",
+     "label_id": "Lokasi",
+     "label_en": "Location",
+     "value": 1.0,
+     "shap": -0.28
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 4.99,
+   "h2_next": 7.23,
    "decision": "STANDBY"
   },
   "ai_correct": false,
-  "difficulty": 0.16,
-  "source_time_local": "2024-01-28 09:00:00"
+  "difficulty": 0.34,
+  "source_time_local": "2024-02-09 14:00:00"
  },
  {
   "id": "H04",
@@ -353,115 +353,115 @@
   "site": "egypt",
   "site_name": "Shibin El Kom, Menofia",
   "country": "Egypt",
-  "time_label": "15:00",
-  "next_label": "16:00",
+  "time_label": "14:00",
+  "next_label": "15:00",
   "date_label": {
-   "en": "22 Feb",
-   "id": "22 Feb"
+   "en": "13 Feb",
+   "id": "13 Feb"
   },
   "history": {
    "hour": [
+    9,
     10,
     11,
     12,
     13,
-    14,
-    15
+    14
    ],
    "ghi": [
-    611.13,
-    500.68,
-    690.27,
-    661.47,
-    553.69,
-    426.8
+    214.6,
+    277.75,
+    479.3,
+    631.75,
+    540.9,
+    394.55
    ],
    "clr": [
-    681.99,
-    754.38,
-    764.57,
-    711.85,
-    599.92,
-    436.77
+    443.77,
+    583.92,
+    691.38,
+    696.25,
+    627.95,
+    498.73
    ],
    "h2": [
-    20.44,
-    15.76,
-    22.77,
-    22.5,
-    19.03,
-    15.41
+    5.33,
+    6.88,
+    12.64,
+    17.52,
+    14.25,
+    10.03
    ]
   },
   "now": {
-   "ghi": 426.8,
-   "cloud": 13.63,
-   "t2m": 19.68,
-   "ws10m": 3.52,
-   "rh2m": 82.97,
-   "precip": 0.0
+   "ghi": 394.55,
+   "cloud": 91.31,
+   "t2m": 22.9,
+   "ws10m": 6.23,
+   "rh2m": 37.52,
+   "precip": 0.01
   },
   "system": {
    "status": "RUN",
-   "h2_now": 15.41,
-   "p_kw": 806.62
+   "h2_now": 10.03,
+   "p_kw": 498.95
   },
   "next": {
-   "clr_ghi": 234.91,
-   "sun_elev": 15.48
+   "clr_ghi": 318.48,
+   "sun_elev": 24.92
   },
   "ai": {
-   "pred_h2": 7.95,
+   "pred_h2": 8.03,
    "rec": "RUN",
-   "q10": 6.16,
-   "q90": 9.31,
-   "shap_base": 9.27,
+   "q10": 6.92,
+   "q90": 8.37,
+   "shap_base": 11.38,
    "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -3.69
-    },
     {
      "feature": "h2_now",
      "label_id": "Produksi H₂ saat ini",
      "label_en": "Current H₂ production",
-     "value": 15.41,
-     "shap": 2.65
+     "value": 10.03,
+     "shap": -1.54
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -146.35,
+     "shap": -1.26
     },
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 234.91,
-     "shap": -1.41
+     "value": 318.48,
+     "shap": -0.85
     },
     {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 13.63,
-     "shap": 1.41
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.61
     },
     {
-     "feature": "ghi_lag3",
-     "label_id": "Radiasi 3 jam lalu",
-     "label_en": "Radiation 3 hours ago",
-     "value": 690.27,
-     "shap": -0.45
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 24.92,
+     "shap": 0.28
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 7.86,
-   "decision": "RUN"
+   "h2_next": 7.31,
+   "decision": "STANDBY"
   },
-  "ai_correct": true,
-  "difficulty": 0.2,
-  "source_time_local": "2024-02-22 15:00:00"
+  "ai_correct": false,
+  "difficulty": 0.04,
+  "source_time_local": "2024-02-13 14:00:00"
  },
  {
   "id": "H05",
@@ -469,1751 +469,11 @@
   "site": "indonesia",
   "site_name": "Jakarta",
   "country": "Indonesia",
-  "time_label": "14:00",
-  "next_label": "15:00",
-  "date_label": {
-   "en": "4 Apr",
-   "id": "4 Apr"
-  },
-  "history": {
-   "hour": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "ghi": [
-    441.79,
-    546.68,
-    551.91,
-    549.73,
-    456.36,
-    356.61
-   ],
-   "clr": [
-    800.25,
-    936.61,
-    1004.26,
-    998.5,
-    919.75,
-    773.46
-   ],
-   "h2": [
-    11.4,
-    13.9,
-    14.61,
-    14.05,
-    11.76,
-    8.87
-   ]
-  },
-  "now": {
-   "ghi": 356.61,
-   "cloud": 58.18,
-   "t2m": 27.24,
-   "ws10m": 2.26,
-   "rh2m": 75.82,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 8.87,
-   "p_kw": 481.74
-  },
-  "next": {
-   "clr_ghi": 569.86,
-   "sun_elev": 35.11
-  },
-  "ai": {
-   "pred_h2": 7.24,
-   "rec": "RUN",
-   "q10": 5.61,
-   "q90": 9.64,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -1.64
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 8.87,
-     "shap": -1.13
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 569.86,
-     "shap": 0.93
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 356.61,
-     "shap": -0.38
-    },
-    {
-     "feature": "csi",
-     "label_id": "Kecerahan langit saat ini",
-     "label_en": "Current sky clearness",
-     "value": 0.46,
-     "shap": 0.25
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 7.5,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.1,
-  "source_time_local": "2024-04-04 14:00:00"
- },
- {
-  "id": "H06",
-  "set": "S1",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "07:00",
-  "next_label": "08:00",
-  "date_label": {
-   "en": "28 Jun",
-   "id": "28 Jun"
-  },
-  "history": {
-   "hour": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "ghi": [
-    0.0,
-    0.0,
-    0.0,
-    20.98,
-    126.1,
-    178.32
-   ],
-   "clr": [
-    0.0,
-    0.0,
-    0.0,
-    63.22,
-    278.43,
-    494.59
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.6,
-    3.25
-   ]
-  },
-  "now": {
-   "ghi": 178.32,
-   "cloud": 81.39,
-   "t2m": 25.33,
-   "ws10m": 3.35,
-   "rh2m": 70.22,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 3.25,
-   "p_kw": 215.45
-  },
-  "next": {
-   "clr_ghi": 689.46,
-   "sun_elev": 43.19
-  },
-  "ai": {
-   "pred_h2": 6.53,
-   "rec": "STANDBY",
-   "q10": 4.28,
-   "q90": 8.44,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 3.25,
-     "shap": -2.78
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 81.39,
-     "shap": -1.35
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 689.46,
-     "shap": 1.16
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 178.32,
-     "shap": -0.53
-    },
-    {
-     "feature": "elev_next",
-     "label_id": "Tinggi matahari jam berikutnya",
-     "label_en": "Sun height next hour",
-     "value": 43.19,
-     "shap": 0.27
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 3.96,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.01,
-  "source_time_local": "2024-06-28 07:00:00"
- },
- {
-  "id": "H07",
-  "set": "S1",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "09:00",
-  "next_label": "10:00",
-  "date_label": {
-   "en": "1 Jul",
-   "id": "1 Jul"
-  },
-  "history": {
-   "hour": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "ghi": [
-    0.0,
-    0.0,
-    32.42,
-    104.24,
-    207.57,
-    289.86
-   ],
-   "clr": [
-    0.0,
-    0.0,
-    55.16,
-    294.11,
-    516.5,
-    697.91
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    0.0,
-    2.04,
-    4.96,
-    7.31
-   ]
-  },
-  "now": {
-   "ghi": 289.86,
-   "cloud": 78.25,
-   "t2m": 23.4,
-   "ws10m": 3.69,
-   "rh2m": 61.92,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 7.31,
-   "p_kw": 408.48
-  },
-  "next": {
-   "clr_ghi": 824.94,
-   "sun_elev": 53.92
-  },
-  "ai": {
-   "pred_h2": 8.41,
-   "rec": "RUN",
-   "q10": 5.53,
-   "q90": 11.33,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 78.25,
-     "shap": -1.56
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 7.31,
-     "shap": -1.53
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 824.94,
-     "shap": 1.52
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": 0.57
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 289.86,
-     "shap": -0.41
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 10.2,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.27,
-  "source_time_local": "2024-07-01 09:00:00"
- },
- {
-  "id": "H08",
-  "set": "S1",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "14:00",
-  "next_label": "15:00",
-  "date_label": {
-   "en": "2 Sep",
-   "id": "2 Sep"
-  },
-  "history": {
-   "hour": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "ghi": [
-    420.4,
-    455.46,
-    423.81,
-    340.36,
-    435.73,
-    322.6
-   ],
-   "clr": [
-    766.94,
-    884.61,
-    943.03,
-    938.12,
-    870.22,
-    744.01
-   ],
-   "h2": [
-    10.74,
-    11.43,
-    10.83,
-    8.25,
-    11.11,
-    7.62
-   ]
-  },
-  "now": {
-   "ghi": 322.6,
-   "cloud": 72.27,
-   "t2m": 31.18,
-   "ws10m": 1.12,
-   "rh2m": 73.27,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 7.62,
-   "p_kw": 423.33
-  },
-  "next": {
-   "clr_ghi": 568.31,
-   "sun_elev": 35.01
-  },
-  "ai": {
-   "pred_h2": 6.49,
-   "rec": "STANDBY",
-   "q10": 3.72,
-   "q90": 8.66,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 7.62,
-     "shap": -1.56
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -1.47
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 568.31,
-     "shap": 1.0
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 72.27,
-     "shap": -0.74
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 322.6,
-     "shap": -0.42
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 6.67,
-   "decision": "RUN"
-  },
-  "ai_correct": false,
-  "difficulty": 0.02,
-  "source_time_local": "2024-09-02 14:00:00"
- },
- {
-  "id": "H09",
-  "set": "S1",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "14:00",
-  "next_label": "15:00",
-  "date_label": {
-   "en": "19 Sep",
-   "id": "19 Sep"
-  },
-  "history": {
-   "hour": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "ghi": [
-    526.94,
-    584.15,
-    535.69,
-    596.49,
-    557.89,
-    396.34
-   ],
-   "clr": [
-    725.43,
-    838.47,
-    891.15,
-    879.81,
-    805.21,
-    672.54
-   ],
-   "h2": [
-    14.72,
-    16.39,
-    14.72,
-    16.63,
-    15.22,
-    10.73
-   ]
-  },
-  "now": {
-   "ghi": 396.34,
-   "cloud": 56.87,
-   "t2m": 28.88,
-   "ws10m": 5.33,
-   "rh2m": 80.55,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 10.73,
-   "p_kw": 571.67
-  },
-  "next": {
-   "clr_ghi": 491.14,
-   "sun_elev": 30.2
-  },
-  "ai": {
-   "pred_h2": 7.01,
-   "rec": "RUN",
-   "q10": 5.41,
-   "q90": 8.5,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -1.74
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 10.73,
-     "shap": -0.35
-    },
-    {
-     "feature": "ghi_lag3",
-     "label_id": "Radiasi 3 jam lalu",
-     "label_en": "Radiation 3 hours ago",
-     "value": 535.69,
-     "shap": -0.3
-    },
-    {
-     "feature": "t2m",
-     "label_id": "Suhu udara",
-     "label_en": "Air temperature",
-     "value": 28.88,
-     "shap": -0.18
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 396.34,
-     "shap": 0.15
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 7.49,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.06,
-  "source_time_local": "2024-09-19 14:00:00"
- },
- {
-  "id": "H10",
-  "set": "S1",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "15:00",
-  "next_label": "16:00",
-  "date_label": {
-   "en": "17 Oct",
-   "id": "17 Okt"
-  },
-  "history": {
-   "hour": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "ghi": [
-    724.95,
-    704.56,
-    677.85,
-    654.94,
-    512.22,
-    353.06
-   ],
-   "clr": [
-    733.94,
-    777.14,
-    757.09,
-    675.17,
-    537.15,
-    353.06
-   ],
-   "h2": [
-    23.83,
-    23.37,
-    21.9,
-    21.55,
-    16.71,
-    12.72
-   ]
-  },
-  "now": {
-   "ghi": 353.06,
-   "cloud": 0.0,
-   "t2m": 25.43,
-   "ws10m": 2.85,
-   "rh2m": 71.88,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 12.72,
-   "p_kw": 670.14
-  },
-  "next": {
-   "clr_ghi": 138.64,
-   "sun_elev": 10.16
-  },
-  "ai": {
-   "pred_h2": 5.47,
-   "rec": "STANDBY",
-   "q10": 3.53,
-   "q90": 5.79,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -3.17
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 138.64,
-     "shap": -2.37
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 12.72,
-     "shap": 1.91
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 0.0,
-     "shap": 1.86
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 353.06,
-     "shap": -0.66
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 4.89,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.17,
-  "source_time_local": "2024-10-17 15:00:00"
- },
- {
-  "id": "H11",
-  "set": "S1",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "13:00",
-  "next_label": "14:00",
-  "date_label": {
-   "en": "5 Nov",
-   "id": "5 Nov"
-  },
-  "history": {
-   "hour": [
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "ghi": [
-    249.5,
-    349.68,
-    382.99,
-    232.59,
-    263.97,
-    156.46
-   ],
-   "clr": [
-    693.23,
-    865.21,
-    976.48,
-    1019.31,
-    990.76,
-    892.81
-   ],
-   "h2": [
-    5.84,
-    8.71,
-    9.58,
-    5.38,
-    6.3,
-    3.27
-   ]
-  },
-  "now": {
-   "ghi": 156.46,
-   "cloud": 100.0,
-   "t2m": 23.28,
-   "ws10m": 2.43,
-   "rh2m": 64.25,
-   "precip": 0.12
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 3.27,
-   "p_kw": 216.08
-  },
-  "next": {
-   "clr_ghi": 732.26,
-   "sun_elev": 46.35
-  },
-  "ai": {
-   "pred_h2": 4.39,
-   "rec": "STANDBY",
-   "q10": 3.06,
-   "q90": 6.22,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 100.0,
-     "shap": -2.55
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 3.27,
-     "shap": -2.53
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 732.26,
-     "shap": 1.1
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 156.46,
-     "shap": -0.61
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -0.27
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 4.42,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.33,
-  "source_time_local": "2024-11-05 13:00:00"
- },
- {
-  "id": "H12",
-  "set": "S1",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "13:00",
-  "next_label": "14:00",
-  "date_label": {
-   "en": "28 Dec",
-   "id": "28 Des"
-  },
-  "history": {
-   "hour": [
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "ghi": [
-    353.27,
-    316.27,
-    275.14,
-    318.42,
-    426.24,
-    309.97
-   ],
-   "clr": [
-    616.32,
-    795.74,
-    920.31,
-    981.35,
-    974.63,
-    900.63
-   ],
-   "h2": [
-    8.48,
-    7.72,
-    6.62,
-    7.82,
-    10.43,
-    7.5
-   ]
-  },
-  "now": {
-   "ghi": 309.97,
-   "cloud": 93.44,
-   "t2m": 25.72,
-   "ws10m": 4.66,
-   "rh2m": 75.24,
-   "precip": 0.28
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 7.5,
-   "p_kw": 417.56
-  },
-  "next": {
-   "clr_ghi": 764.45,
-   "sun_elev": 48.85
-  },
-  "ai": {
-   "pred_h2": 6.09,
-   "rec": "STANDBY",
-   "q10": 3.97,
-   "q90": 8.68,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 93.44,
-     "shap": -2.0
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 7.5,
-     "shap": -1.65
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 764.45,
-     "shap": 1.53
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 309.97,
-     "shap": -0.52
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -0.44
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 4.03,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.08,
-  "source_time_local": "2024-12-28 13:00:00"
- },
- {
-  "id": "H13",
-  "set": "S2",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "07:00",
-  "next_label": "08:00",
-  "date_label": {
-   "en": "4 Mar",
-   "id": "4 Mar"
-  },
-  "history": {
-   "hour": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "ghi": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    3.2,
-    115.24
-   ],
-   "clr": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    6.3,
-    213.57
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    2.94
-   ]
-  },
-  "now": {
-   "ghi": 115.24,
-   "cloud": 61.47,
-   "t2m": 12.52,
-   "ws10m": 1.67,
-   "rh2m": 59.47,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 2.94,
-   "p_kw": 200.05
-  },
-  "next": {
-   "clr_ghi": 426.56,
-   "sun_elev": 26.34
-  },
-  "ai": {
-   "pred_h2": 6.36,
-   "rec": "STANDBY",
-   "q10": 5.07,
-   "q90": 8.48,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 2.94,
-     "shap": -3.12
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 115.24,
-     "shap": -0.77
-    },
-    {
-     "feature": "t2m",
-     "label_id": "Suhu udara",
-     "label_en": "Air temperature",
-     "value": 12.52,
-     "shap": 0.49
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 61.47,
-     "shap": -0.4
-    },
-    {
-     "feature": "ghi_diff1",
-     "label_id": "Perubahan radiasi 1 jam terakhir",
-     "label_en": "Radiation change, last hour",
-     "value": 112.04,
-     "shap": 0.4
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 7.56,
-   "decision": "RUN"
-  },
-  "ai_correct": false,
-  "difficulty": 0.04,
-  "source_time_local": "2024-03-04 07:00:00"
- },
- {
-  "id": "H14",
-  "set": "S2",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "07:00",
-  "next_label": "08:00",
-  "date_label": {
-   "en": "11 Mar",
-   "id": "11 Mar"
-  },
-  "history": {
-   "hour": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "ghi": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    57.2,
-    174.46
-   ],
-   "clr": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    88.34,
-    354.21
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.79,
-    3.81
-   ]
-  },
-  "now": {
-   "ghi": 174.46,
-   "cloud": 58.89,
-   "t2m": 22.1,
-   "ws10m": 5.78,
-   "rh2m": 79.52,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 3.81,
-   "p_kw": 242.4
-  },
-  "next": {
-   "clr_ghi": 599.93,
-   "sun_elev": 37.06
-  },
-  "ai": {
-   "pred_h2": 8.05,
-   "rec": "RUN",
-   "q10": 5.95,
-   "q90": 10.39,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 3.81,
-     "shap": -2.71
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 599.93,
-     "shap": 0.86
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 174.46,
-     "shap": -0.54
-    },
-    {
-     "feature": "ghi_diff1",
-     "label_id": "Perubahan radiasi 1 jam terakhir",
-     "label_en": "Radiation change, last hour",
-     "value": 117.26,
-     "shap": 0.36
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": 0.32
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 11.53,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.22,
-  "source_time_local": "2024-03-11 07:00:00"
- },
- {
-  "id": "H15",
-  "set": "S2",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "15:00",
-  "next_label": "16:00",
-  "date_label": {
-   "en": "1 May",
-   "id": "1 Mei"
-  },
-  "history": {
-   "hour": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "ghi": [
-    685.26,
-    924.58,
-    747.65,
-    683.7,
-    526.36,
-    398.0
-   ],
-   "clr": [
-    937.3,
-    991.8,
-    984.6,
-    916.21,
-    791.36,
-    618.76
-   ],
-   "h2": [
-    16.8,
-    23.12,
-    18.64,
-    16.97,
-    12.84,
-    9.23
-   ]
-  },
-  "now": {
-   "ghi": 398.0,
-   "cloud": 47.91,
-   "t2m": 26.8,
-   "ws10m": 2.55,
-   "rh2m": 76.91,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 9.23,
-   "p_kw": 499.13
-  },
-  "next": {
-   "clr_ghi": 410.68,
-   "sun_elev": 25.41
-  },
-  "ai": {
-   "pred_h2": 5.75,
-   "rec": "STANDBY",
-   "q10": 4.34,
-   "q90": 6.3,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -2.42
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 9.23,
-     "shap": -0.76
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 47.91,
-     "shap": 0.37
-    },
-    {
-     "feature": "ghi_lag3",
-     "label_id": "Radiasi 3 jam lalu",
-     "label_en": "Radiation 3 hours ago",
-     "value": 747.65,
-     "shap": -0.36
-    },
-    {
-     "feature": "t2m",
-     "label_id": "Suhu udara",
-     "label_en": "Air temperature",
-     "value": 26.8,
-     "shap": -0.23
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 5.24,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.13,
-  "source_time_local": "2024-05-01 15:00:00"
- },
- {
-  "id": "H16",
-  "set": "S2",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "10:00",
-  "next_label": "11:00",
-  "date_label": {
-   "en": "19 May",
-   "id": "19 Mei"
-  },
-  "history": {
-   "hour": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "ghi": [
-    0.0,
-    23.59,
-    113.87,
-    146.89,
-    217.78,
-    180.58
-   ],
-   "clr": [
-    0.0,
-    92.62,
-    338.88,
-    562.14,
-    741.39,
-    863.6
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    2.24,
-    3.07,
-    5.05,
-    4.01
-   ]
-  },
-  "now": {
-   "ghi": 180.58,
-   "cloud": 100.0,
-   "t2m": 23.36,
-   "ws10m": 5.04,
-   "rh2m": 69.17,
-   "precip": 0.78
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 4.01,
-   "p_kw": 252.13
-  },
-  "next": {
-   "clr_ghi": 920.2,
-   "sun_elev": 63.53
-  },
-  "ai": {
-   "pred_h2": 5.98,
-   "rec": "STANDBY",
-   "q10": 4.11,
-   "q90": 7.93,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 4.01,
-     "shap": -2.71
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 100.0,
-     "shap": -2.66
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 920.2,
-     "shap": 1.9
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 180.58,
-     "shap": -0.6
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": 0.44
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 5.68,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.09,
-  "source_time_local": "2024-05-19 10:00:00"
- },
- {
-  "id": "H17",
-  "set": "S2",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "15:00",
-  "next_label": "16:00",
-  "date_label": {
-   "en": "30 May",
-   "id": "30 Mei"
-  },
-  "history": {
-   "hour": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "ghi": [
-    335.33,
-    546.75,
-    667.93,
-    692.12,
-    663.44,
-    627.15
-   ],
-   "clr": [
-    964.97,
-    1017.9,
-    1011.49,
-    946.2,
-    826.54,
-    660.81
-   ],
-   "h2": [
-    7.74,
-    13.08,
-    15.72,
-    16.2,
-    15.15,
-    13.32
-   ]
-  },
-  "now": {
-   "ghi": 627.15,
-   "cloud": 7.87,
-   "t2m": 30.58,
-   "ws10m": 3.61,
-   "rh2m": 61.98,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 13.32,
-   "p_kw": 700.22
-  },
-  "next": {
-   "clr_ghi": 460.68,
-   "sun_elev": 28.36
-  },
-  "ai": {
-   "pred_h2": 7.42,
-   "rec": "RUN",
-   "q10": 6.96,
-   "q90": 8.59,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -3.84
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 7.87,
-     "shap": 1.81
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 13.32,
-     "shap": 1.16
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 627.15,
-     "shap": 0.5
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 460.68,
-     "shap": -0.47
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 7.78,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.12,
-  "source_time_local": "2024-05-30 15:00:00"
- },
- {
-  "id": "H18",
-  "set": "S2",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "15:00",
-  "next_label": "16:00",
-  "date_label": {
-   "en": "2 Jun",
-   "id": "2 Jun"
-  },
-  "history": {
-   "hour": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "ghi": [
-    577.2,
-    574.9,
-    720.52,
-    629.15,
-    561.4,
-    338.1
-   ],
-   "clr": [
-    965.65,
-    1018.87,
-    1012.94,
-    948.27,
-    829.34,
-    664.39
-   ],
-   "h2": [
-    13.43,
-    13.54,
-    16.6,
-    14.72,
-    12.81,
-    7.07
-   ]
-  },
-  "now": {
-   "ghi": 338.1,
-   "cloud": 58.36,
-   "t2m": 30.95,
-   "ws10m": 0.67,
-   "rh2m": 66.16,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 7.07,
-   "p_kw": 397.03
-  },
-  "next": {
-   "clr_ghi": 465.03,
-   "sun_elev": 28.62
-  },
-  "ai": {
-   "pred_h2": 5.59,
-   "rec": "STANDBY",
-   "q10": 3.85,
-   "q90": 5.95,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -1.81
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 7.07,
-     "shap": -1.68
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 465.03,
-     "shap": 0.35
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 338.1,
-     "shap": -0.34
-    },
-    {
-     "feature": "t2m",
-     "label_id": "Suhu udara",
-     "label_en": "Air temperature",
-     "value": 30.95,
-     "shap": -0.31
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 3.08,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.15,
-  "source_time_local": "2024-06-02 15:00:00"
- },
- {
-  "id": "H19",
-  "set": "S2",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "14:00",
-  "next_label": "15:00",
-  "date_label": {
-   "en": "15 Jul",
-   "id": "15 Jul"
-  },
-  "history": {
-   "hour": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "ghi": [
-    220.69,
-    193.73,
-    307.27,
-    299.34,
-    300.28,
-    369.04
-   ],
-   "clr": [
-    704.75,
-    835.43,
-    902.27,
-    900.62,
-    830.58,
-    697.03
-   ],
-   "h2": [
-    5.24,
-    4.37,
-    7.49,
-    7.48,
-    7.4,
-    9.56
-   ]
-  },
-  "now": {
-   "ghi": 369.04,
-   "cloud": 62.79,
-   "t2m": 25.92,
-   "ws10m": 3.61,
-   "rh2m": 64.62,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 9.56,
-   "p_kw": 515.71
-  },
-  "next": {
-   "clr_ghi": 509.37,
-   "sun_elev": 31.31
-  },
-  "ai": {
-   "pred_h2": 6.48,
-   "rec": "STANDBY",
-   "q10": 4.74,
-   "q90": 8.31,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -1.52
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 9.56,
-     "shap": -0.64
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 62.79,
-     "shap": -0.41
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 369.04,
-     "shap": -0.32
-    },
-    {
-     "feature": "ghi_diff1",
-     "label_id": "Perubahan radiasi 1 jam terakhir",
-     "label_en": "Radiation change, last hour",
-     "value": 68.76,
-     "shap": 0.26
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 8.57,
-   "decision": "RUN"
-  },
-  "ai_correct": false,
-  "difficulty": 0.02,
-  "source_time_local": "2024-07-15 14:00:00"
- },
- {
-  "id": "H20",
-  "set": "S2",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
   "time_label": "11:00",
   "next_label": "12:00",
   "date_label": {
-   "en": "12 Aug",
-   "id": "12 Agu"
+   "en": "16 Mar",
+   "id": "16 Mar"
   },
   "history": {
    "hour": [
@@ -2225,459 +485,111 @@
     11
    ],
    "ghi": [
-    58.91,
-    239.95,
-    388.61,
-    427.3,
-    154.42,
-    204.73
+    24.38,
+    109.57,
+    216.38,
+    237.07,
+    350.3,
+    388.08
    ],
    "clr": [
-    70.84,
-    324.92,
-    559.73,
-    751.54,
-    886.33,
-    954.64
+    68.72,
+    301.9,
+    547.55,
+    759.83,
+    916.7,
+    989.67
    ],
    "h2": [
-    1.15,
-    6.11,
-    9.99,
-    11.12,
-    3.24,
-    4.7
+    0.0,
+    3.04,
+    4.89,
+    5.01,
+    6.91,
+    7.87
    ]
   },
   "now": {
-   "ghi": 204.73,
-   "cloud": 98.34,
-   "t2m": 22.61,
-   "ws10m": 4.47,
-   "rh2m": 58.13,
-   "precip": 0.47
+   "ghi": 388.08,
+   "cloud": 99.84,
+   "t2m": 28.39,
+   "ws10m": 5.17,
+   "rh2m": 84.42,
+   "precip": 2.65
   },
   "system": {
    "status": "RUN",
-   "h2_now": 4.7,
-   "p_kw": 285.56
+   "h2_now": 7.87,
+   "p_kw": 384.81
   },
   "next": {
-   "clr_ghi": 951.74,
-   "sun_elev": 67.51
+   "clr_ghi": 999.2,
+   "sun_elev": 81.41
   },
   "ai": {
-   "pred_h2": 7.5,
+   "pred_h2": 8.56,
    "rec": "RUN",
-   "q10": 4.49,
-   "q90": 10.36,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 4.7,
-     "shap": -2.32
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 98.34,
-     "shap": -2.2
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 951.74,
-     "shap": 2.15
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 204.73,
-     "shap": -0.59
-    },
-    {
-     "feature": "elev_next",
-     "label_id": "Tinggi matahari jam berikutnya",
-     "label_en": "Sun height next hour",
-     "value": 67.51,
-     "shap": 0.43
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 5.69,
-   "decision": "STANDBY"
-  },
-  "ai_correct": false,
-  "difficulty": 0.14,
-  "source_time_local": "2024-08-12 11:00:00"
- },
- {
-  "id": "H21",
-  "set": "S2",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "14:00",
-  "next_label": "15:00",
-  "date_label": {
-   "en": "8 Sep",
-   "id": "8 Sep"
-  },
-  "history": {
-   "hour": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "ghi": [
-    363.74,
-    505.72,
-    469.66,
-    414.03,
-    408.29,
-    377.6
-   ],
-   "clr": [
-    753.67,
-    869.96,
-    926.53,
-    919.43,
-    849.15,
-    720.55
-   ],
-   "h2": [
-    9.33,
-    13.33,
-    12.24,
-    10.27,
-    10.37,
-    9.4
-   ]
-  },
-  "now": {
-   "ghi": 377.6,
-   "cloud": 71.5,
-   "t2m": 30.53,
-   "ws10m": 1.2,
-   "rh2m": 73.65,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 9.4,
-   "p_kw": 507.66
-  },
-  "next": {
-   "clr_ghi": 542.63,
-   "sun_elev": 33.38
-  },
-  "ai": {
-   "pred_h2": 6.58,
-   "rec": "STANDBY",
-   "q10": 4.43,
-   "q90": 7.93,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -1.48
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 71.5,
-     "shap": -0.89
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 9.4,
-     "shap": -0.65
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 542.63,
-     "shap": 0.45
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 377.6,
-     "shap": -0.21
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 5.63,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.0,
-  "source_time_local": "2024-09-08 14:00:00"
- },
- {
-  "id": "H22",
-  "set": "S2",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "13:00",
-  "next_label": "14:00",
-  "date_label": {
-   "en": "31 Oct",
-   "id": "31 Okt"
-  },
-  "history": {
-   "hour": [
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "ghi": [
-    376.39,
-    343.34,
-    380.85,
-    557.99,
-    302.16,
-    341.61
-   ],
-   "clr": [
-    695.36,
-    868.63,
-    980.74,
-    1023.9,
-    995.15,
-    896.47
-   ],
-   "h2": [
-    9.29,
-    8.44,
-    9.65,
-    14.14,
-    7.35,
-    8.3
-   ]
-  },
-  "now": {
-   "ghi": 341.61,
-   "cloud": 78.77,
-   "t2m": 25.79,
-   "ws10m": 1.86,
-   "rh2m": 74.18,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 8.3,
-   "p_kw": 455.77
-  },
-  "next": {
-   "clr_ghi": 734.73,
-   "sun_elev": 46.54
-  },
-  "ai": {
-   "pred_h2": 7.33,
-   "rec": "RUN",
-   "q10": 4.57,
-   "q90": 9.26,
-   "shap_base": 9.27,
+   "q10": 7.18,
+   "q90": 9.61,
+   "shap_base": 11.38,
    "shap": [
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 734.73,
-     "shap": 1.48
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 78.77,
-     "shap": -1.41
+     "value": 999.2,
+     "shap": 3.44
     },
     {
      "feature": "h2_now",
      "label_id": "Produksi H₂ saat ini",
      "label_en": "Current H₂ production",
-     "value": 8.3,
-     "shap": -1.39
+     "value": 7.87,
+     "shap": -2.73
     },
     {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -0.48
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.39,
+     "shap": -2.02
     },
     {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 341.61,
-     "shap": -0.4
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": 37.78,
+     "shap": -0.58
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 8.69,
+     "shap": -0.57
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 7.1,
+   "h2_next": 9.3,
    "decision": "RUN"
   },
   "ai_correct": true,
   "difficulty": 0.11,
-  "source_time_local": "2024-10-31 13:00:00"
+  "source_time_local": "2024-03-16 11:00:00"
  },
  {
-  "id": "H23",
-  "set": "S2",
+  "id": "H06",
+  "set": "S1",
   "site": "egypt",
   "site_name": "Shibin El Kom, Menofia",
   "country": "Egypt",
-  "time_label": "12:00",
-  "next_label": "13:00",
-  "date_label": {
-   "en": "20 Dec",
-   "id": "20 Des"
-  },
-  "history": {
-   "hour": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "ghi": [
-    71.25,
-    234.5,
-    275.0,
-    283.15,
-    260.75,
-    276.68
-   ],
-   "clr": [
-    83.09,
-    267.2,
-    420.54,
-    527.37,
-    579.58,
-    573.39
-   ],
-   "h2": [
-    4.52,
-    11.51,
-    10.54,
-    9.6,
-    8.14,
-    8.97
-   ]
-  },
-  "now": {
-   "ghi": 276.68,
-   "cloud": 70.14,
-   "t2m": 15.89,
-   "ws10m": 5.02,
-   "rh2m": 89.19,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 8.97,
-   "p_kw": 486.22
-  },
-  "next": {
-   "clr_ghi": 509.26,
-   "sun_elev": 31.3
-  },
-  "ai": {
-   "pred_h2": 8.36,
-   "rec": "RUN",
-   "q10": 5.65,
-   "q90": 11.75,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 70.14,
-     "shap": -0.94
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 8.97,
-     "shap": -0.82
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 509.26,
-     "shap": 0.57
-    },
-    {
-     "feature": "t2m",
-     "label_id": "Suhu udara",
-     "label_en": "Air temperature",
-     "value": 15.89,
-     "shap": 0.5
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 276.68,
-     "shap": -0.47
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 8.57,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.27,
-  "source_time_local": "2024-12-20 12:00:00"
- },
- {
-  "id": "H24",
-  "set": "S2",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
   "time_label": "15:00",
   "next_label": "16:00",
   "date_label": {
-   "en": "21 Dec",
-   "id": "21 Des"
+   "en": "25 Jun",
+   "id": "25 Jun"
   },
   "history": {
    "hour": [
@@ -2689,227 +601,807 @@
     15
    ],
    "ghi": [
-    504.57,
-    442.11,
-    582.63,
-    485.61,
-    508.78,
-    384.9
+    948.22,
+    1000.38,
+    993.05,
+    918.92,
+    789.85,
+    612.15
    ],
    "clr": [
-    924.7,
-    981.81,
-    971.15,
-    893.46,
-    754.13,
-    562.89
+    951.12,
+    1000.38,
+    993.8,
+    925.47,
+    797.28,
+    619.88
    ],
    "h2": [
-    12.63,
-    10.96,
-    14.51,
-    11.7,
-    12.24,
-    9.12
+    19.7,
+    20.88,
+    20.72,
+    18.99,
+    16.2,
+    12.46
    ]
   },
   "now": {
-   "ghi": 384.9,
-   "cloud": 37.2,
-   "t2m": 26.43,
-   "ws10m": 3.07,
-   "rh2m": 65.86,
+   "ghi": 612.15,
+   "cloud": 9.56,
+   "t2m": 40.69,
+   "ws10m": 4.57,
+   "rh2m": 15.48,
    "precip": 0.0
   },
   "system": {
    "status": "RUN",
-   "h2_now": 9.12,
-   "p_kw": 493.7
+   "h2_now": 12.46,
+   "p_kw": 642.62
   },
   "next": {
-   "clr_ghi": 333.63,
-   "sun_elev": 20.99
+   "clr_ghi": 411.12,
+   "sun_elev": 30.04
   },
   "ai": {
-   "pred_h2": 5.31,
-   "rec": "STANDBY",
-   "q10": 4.02,
-   "q90": 5.98,
-   "shap_base": 9.27,
+   "pred_h2": 8.04,
+   "rec": "RUN",
+   "q10": 7.93,
+   "q90": 8.16,
+   "shap_base": 11.38,
    "shap": [
     {
      "feature": "hour",
      "label_id": "Jam dalam sehari",
      "label_en": "Time of day",
      "value": null,
-     "shap": -1.73
+     "shap": -1.78
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -177.7,
+     "shap": -1.24
     },
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 333.63,
-     "shap": -1.16
+     "value": 411.12,
+     "shap": -0.75
     },
     {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 9.12,
-     "shap": -0.98
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 30.04,
+     "shap": 0.33
     },
     {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 37.2,
-     "shap": 0.9
-    },
-    {
-     "feature": "t2m",
-     "label_id": "Suhu udara",
-     "label_en": "Air temperature",
-     "value": 26.43,
-     "shap": -0.29
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.99,
+     "shap": 0.31
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 4.83,
-   "decision": "STANDBY"
+   "h2_next": 8.23,
+   "decision": "RUN"
   },
   "ai_correct": true,
-  "difficulty": 0.2,
-  "source_time_local": "2024-12-21 15:00:00"
+  "difficulty": 0.05,
+  "source_time_local": "2024-06-25 15:00:00"
  },
  {
-  "id": "H25",
-  "set": "S3",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "08:00",
-  "next_label": "09:00",
+  "id": "H07",
+  "set": "S1",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
   "date_label": {
-   "en": "18 Jan",
-   "id": "18 Jan"
+   "en": "27 Jun",
+   "id": "27 Jun"
   },
   "history": {
    "hour": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
    ],
    "ghi": [
-    0.0,
-    0.0,
-    0.0,
-    19.73,
-    95.42,
-    115.46
+    928.33,
+    1008.12,
+    1002.95,
+    935.03,
+    807.22,
+    632.75
    ],
    "clr": [
-    0.0,
-    0.0,
-    0.0,
-    112.12,
-    362.64,
-    593.0
+    938.3,
+    1010.92,
+    1003.72,
+    935.47,
+    807.67,
+    633.2
    ],
    "h2": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.67,
-    2.17
+    19.53,
+    21.98,
+    21.5,
+    19.35,
+    16.46,
+    12.75
    ]
   },
   "now": {
-   "ghi": 115.46,
-   "cloud": 100.0,
-   "t2m": 23.71,
-   "ws10m": 2.72,
-   "rh2m": 72.47,
-   "precip": 2.21
+   "ghi": 632.75,
+   "cloud": 0.63,
+   "t2m": 43.31,
+   "ws10m": 4.26,
+   "rh2m": 14.15,
+   "precip": 0.0
   },
   "system": {
    "status": "RUN",
-   "h2_now": 2.17,
-   "p_kw": 159.25
+   "h2_now": 12.75,
+   "p_kw": 662.21
   },
   "next": {
-   "clr_ghi": 782.79,
-   "sun_elev": 50.33
+   "clr_ghi": 426.52,
+   "sun_elev": 30.09
   },
   "ai": {
-   "pred_h2": 4.71,
-   "rec": "STANDBY",
-   "q10": 3.14,
-   "q90": 6.64,
-   "shap_base": 9.27,
+   "pred_h2": 8.39,
+   "rec": "RUN",
+   "q10": 8.16,
+   "q90": 8.42,
+   "shap_base": 11.38,
    "shap": [
     {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 2.17,
-     "shap": -3.01
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -1.88
     },
     {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 100.0,
-     "shap": -2.52
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -174.47,
+     "shap": -1.34
     },
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 782.79,
-     "shap": 1.45
+     "value": 426.52,
+     "shap": -0.76
     },
     {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 115.46,
-     "shap": -0.73
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 30.09,
+     "shap": 0.33
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 1.0,
+     "shap": 0.32
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 8.3,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.09,
+  "source_time_local": "2024-06-27 15:00:00"
+ },
+ {
+  "id": "H08",
+  "set": "S1",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "18 Aug",
+   "id": "18 Agu"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    749.05,
+    771.65,
+    735.88,
+    678.8,
+    583.28,
+    366.62
+   ],
+   "clr": [
+    820.0,
+    889.53,
+    889.78,
+    811.03,
+    662.97,
+    465.33
+   ],
+   "h2": [
+    17.53,
+    18.12,
+    17.0,
+    15.93,
+    14.62,
+    9.19
+   ]
+  },
+  "now": {
+   "ghi": 366.62,
+   "cloud": 63.46,
+   "t2m": 29.44,
+   "ws10m": 3.95,
+   "rh2m": 70.04,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 9.19,
+   "p_kw": 454.68
+  },
+  "next": {
+   "clr_ghi": 236.25,
+   "sun_elev": 19.44
+  },
+  "ai": {
+   "pred_h2": 5.01,
+   "rec": "STANDBY",
+   "q10": 4.61,
+   "q90": 5.5,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 9.19,
+     "shap": -2.29
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 236.25,
+     "shap": -1.61
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -216.66,
+     "shap": -1.39
     },
     {
      "feature": "hour",
      "label_id": "Jam dalam sehari",
      "label_en": "Time of day",
      "value": null,
-     "shap": 0.27
+     "shap": -0.83
+    },
+    {
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 19.44,
+     "shap": 0.16
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 5.75,
+   "h2_next": 5.07,
    "decision": "STANDBY"
   },
   "ai_correct": true,
-  "difficulty": 0.29,
-  "source_time_local": "2024-01-18 08:00:00"
+  "difficulty": 0.35,
+  "source_time_local": "2024-08-18 15:00:00"
  },
  {
-  "id": "H26",
-  "set": "S3",
+  "id": "H09",
+  "set": "S1",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "1 Sep",
+   "id": "1 Sep"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    865.95,
+    921.0,
+    913.3,
+    838.35,
+    701.4,
+    520.17
+   ],
+   "clr": [
+    870.53,
+    923.7,
+    913.6,
+    841.15,
+    704.12,
+    521.0
+   ],
+   "h2": [
+    21.72,
+    22.95,
+    22.8,
+    20.91,
+    17.42,
+    13.31
+   ]
+  },
+  "now": {
+   "ghi": 520.17,
+   "cloud": 1.37,
+   "t2m": 38.08,
+   "ws10m": 5.66,
+   "rh2m": 22.18,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 13.31,
+   "p_kw": 682.21
+  },
+  "next": {
+   "clr_ghi": 306.5,
+   "sun_elev": 22.5
+  },
+  "ai": {
+   "pred_h2": 7.68,
+   "rec": "STANDBY",
+   "q10": 7.68,
+   "q90": 8.03,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -1.96
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 306.5,
+     "shap": -1.48
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -181.23,
+     "shap": -1.25
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 1.0,
+     "shap": 0.36
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 13.31,
+     "shap": 0.3
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 7.81,
+   "decision": "RUN"
+  },
+  "ai_correct": false,
+  "difficulty": 0.0,
+  "source_time_local": "2024-09-01 15:00:00"
+ },
+ {
+  "id": "H10",
+  "set": "S1",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "24 Sep",
+   "id": "24 Sep"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    795.55,
+    852.97,
+    831.25,
+    747.67,
+    608.97,
+    413.0
+   ],
+   "clr": [
+    818.58,
+    865.03,
+    845.53,
+    758.12,
+    610.38,
+    414.45
+   ],
+   "h2": [
+    21.16,
+    22.97,
+    22.13,
+    20.13,
+    16.87,
+    11.99
+   ]
+  },
+  "now": {
+   "ghi": 413.0,
+   "cloud": 2.06,
+   "t2m": 34.7,
+   "ws10m": 5.33,
+   "rh2m": 23.68,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 11.99,
+   "p_kw": 618.02
+  },
+  "next": {
+   "clr_ghi": 202.85,
+   "sun_elev": 16.27
+  },
+  "ai": {
+   "pred_h2": 6.25,
+   "rec": "STANDBY",
+   "q10": 5.98,
+   "q90": 6.34,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 202.85,
+     "shap": -2.4
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -1.64
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -195.97,
+     "shap": -1.35
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 11.99,
+     "shap": -0.52
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 1.0,
+     "shap": 0.36
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 6.3,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.19,
+  "source_time_local": "2024-09-24 15:00:00"
+ },
+ {
+  "id": "H11",
+  "set": "S1",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "25 Nov",
+   "id": "25 Nov"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    405.05,
+    493.15,
+    542.85,
+    425.75,
+    284.2,
+    202.5
+   ],
+   "clr": [
+    504.7,
+    608.9,
+    644.2,
+    617.1,
+    528.85,
+    386.12
+   ],
+   "h2": [
+    16.01,
+    18.09,
+    19.43,
+    13.49,
+    13.16,
+    9.19
+   ]
+  },
+  "now": {
+   "ghi": 202.5,
+   "cloud": 83.97,
+   "t2m": 20.69,
+   "ws10m": 5.71,
+   "rh2m": 30.4,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 9.19,
+   "p_kw": 454.88
+  },
+  "next": {
+   "clr_ghi": 209.75,
+   "sun_elev": 15.12
+  },
+  "ai": {
+   "pred_h2": 5.66,
+   "rec": "STANDBY",
+   "q10": 4.71,
+   "q90": 6.1,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 9.19,
+     "shap": -2.26
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 209.75,
+     "shap": -1.55
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -81.7,
+     "shap": -1.23
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.52,
+     "shap": -0.86
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.41
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 5.26,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.26,
+  "source_time_local": "2024-11-25 14:00:00"
+ },
+ {
+  "id": "H12",
+  "set": "S1",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "8 Dec",
+   "id": "8 Des"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    486.45,
+    666.15,
+    673.5,
+    654.62,
+    598.42,
+    483.95
+   ],
+   "clr": [
+    781.85,
+    908.75,
+    968.45,
+    954.17,
+    864.38,
+    704.25
+   ],
+   "h2": [
+    10.13,
+    13.23,
+    14.53,
+    12.93,
+    12.11,
+    10.41
+   ]
+  },
+  "now": {
+   "ghi": 483.95,
+   "cloud": 99.88,
+   "t2m": 28.94,
+   "ws10m": 4.13,
+   "rh2m": 81.73,
+   "precip": 0.25
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 10.41,
+   "p_kw": 520.72
+  },
+  "next": {
+   "clr_ghi": 493.48,
+   "sun_elev": 33.35
+  },
+  "ai": {
+   "pred_h2": 7.46,
+   "rec": "STANDBY",
+   "q10": 6.36,
+   "q90": 8.58,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 10.41,
+     "shap": -1.44
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -114.47,
+     "shap": -1.03
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.63
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 493.48,
+     "shap": 0.51
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.69,
+     "shap": -0.43
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 6.8,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.03,
+  "source_time_local": "2024-12-08 14:00:00"
+ },
+ {
+  "id": "H13",
+  "set": "S2",
   "site": "egypt",
   "site_name": "Shibin El Kom, Menofia",
   "country": "Egypt",
   "time_label": "07:00",
   "next_label": "08:00",
   "date_label": {
-   "en": "24 Jan",
-   "id": "24 Jan"
+   "en": "17 Jan",
+   "id": "17 Jan"
   },
   "history": {
    "hour": [
@@ -2926,7 +1418,7 @@
     0.0,
     0.0,
     0.0,
-    50.95
+    46.33
    ],
    "clr": [
     0.0,
@@ -2934,7 +1426,7 @@
     0.0,
     0.0,
     0.0,
-    79.64
+    46.4
    ],
    "h2": [
     0.0,
@@ -2942,206 +1434,206 @@
     0.0,
     0.0,
     0.0,
-    2.1
+    0.0
    ]
   },
   "now": {
-   "ghi": 50.95,
-   "cloud": 47.87,
-   "t2m": 11.18,
-   "ws10m": 2.89,
-   "rh2m": 73.72,
+   "ghi": 46.33,
+   "cloud": 61.07,
+   "t2m": 9.9,
+   "ws10m": 3.1,
+   "rh2m": 58.19,
    "precip": 0.0
   },
   "system": {
-   "status": "RUN",
-   "h2_now": 2.1,
-   "p_kw": 155.53
+   "status": "STANDBY",
+   "h2_now": 0.0,
+   "p_kw": 66.47
   },
   "next": {
-   "clr_ghi": 276.02,
-   "sun_elev": 17.76
+   "clr_ghi": 180.1,
+   "sun_elev": 17.08
   },
   "ai": {
-   "pred_h2": 7.18,
-   "rec": "RUN",
-   "q10": 4.23,
-   "q90": 8.4,
-   "shap_base": 9.27,
+   "pred_h2": 5.82,
+   "rec": "STANDBY",
+   "q10": 5.04,
+   "q90": 6.3,
+   "shap_base": 11.38,
    "shap": [
     {
      "feature": "h2_now",
      "label_id": "Produksi H₂ saat ini",
      "label_en": "Current H₂ production",
-     "value": 2.1,
-     "shap": -2.89
+     "value": 0.0,
+     "shap": -4.54
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 180.1,
+     "shap": -2.21
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 0.91,
+     "shap": -0.74
     },
     {
      "feature": "t2m",
      "label_id": "Suhu udara",
      "label_en": "Air temperature",
-     "value": 11.18,
-     "shap": 1.29
+     "value": 9.9,
+     "shap": 0.52
     },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 1.0,
+     "shap": 0.51
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 5.58,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.24,
+  "source_time_local": "2024-01-17 07:00:00"
+ },
+ {
+  "id": "H14",
+  "set": "S2",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "11:00",
+  "next_label": "12:00",
+  "date_label": {
+   "en": "3 Feb",
+   "id": "3 Feb"
+  },
+  "history": {
+   "hour": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ghi": [
+    39.85,
+    166.57,
+    318.9,
+    436.65,
+    453.73,
+    398.58
+   ],
+   "clr": [
+    64.57,
+    290.23,
+    536.92,
+    751.72,
+    910.03,
+    995.95
+   ],
+   "h2": [
+    0.0,
+    4.09,
+    6.76,
+    8.73,
+    8.83,
+    8.4
+   ]
+  },
+  "now": {
+   "ghi": 398.58,
+   "cloud": 99.15,
+   "t2m": 29.8,
+   "ws10m": 4.96,
+   "rh2m": 74.17,
+   "precip": 0.36
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 8.4,
+   "p_kw": 412.63
+  },
+  "next": {
+   "clr_ghi": 1006.4,
+   "sun_elev": 78.02
+  },
+  "ai": {
+   "pred_h2": 8.75,
+   "rec": "RUN",
+   "q10": 6.85,
+   "q90": 10.01,
+   "shap_base": 11.38,
+   "shap": [
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 276.02,
-     "shap": -1.1
+     "value": 1006.4,
+     "shap": 3.38
     },
     {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 50.95,
-     "shap": -0.7
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 8.4,
+     "shap": -2.4
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.4,
+     "shap": -1.94
     },
     {
      "feature": "ghi_diff1",
      "label_id": "Perubahan radiasi 1 jam terakhir",
      "label_en": "Radiation change, last hour",
-     "value": 50.95,
-     "shap": 0.69
+     "value": -55.15,
+     "shap": -1.03
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 28.53,
+     "shap": -0.37
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 5.54,
-   "decision": "STANDBY"
-  },
-  "ai_correct": false,
-  "difficulty": 0.09,
-  "source_time_local": "2024-01-24 07:00:00"
- },
- {
-  "id": "H27",
-  "set": "S3",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "08:00",
-  "next_label": "09:00",
-  "date_label": {
-   "en": "15 Feb",
-   "id": "15 Feb"
-  },
-  "history": {
-   "hour": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "ghi": [
-    0.0,
-    0.0,
-    0.0,
-    34.64,
-    173.7,
-    178.52
-   ],
-   "clr": [
-    0.0,
-    0.0,
-    0.0,
-    85.5,
-    345.92,
-    588.22
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    3.64,
-    3.89
-   ]
-  },
-  "now": {
-   "ghi": 178.52,
-   "cloud": 96.08,
-   "t2m": 22.81,
-   "ws10m": 4.28,
-   "rh2m": 63.2,
-   "precip": 0.36
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 3.89,
-   "p_kw": 246.04
-  },
-  "next": {
-   "clr_ghi": 789.34,
-   "sun_elev": 50.87
-  },
-  "ai": {
-   "pred_h2": 5.89,
-   "rec": "STANDBY",
-   "q10": 3.9,
-   "q90": 8.81,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 3.89,
-     "shap": -2.68
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 96.08,
-     "shap": -2.22
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 789.34,
-     "shap": 1.6
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 178.52,
-     "shap": -0.61
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": 0.3
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 5.62,
-   "decision": "STANDBY"
+   "h2_next": 8.22,
+   "decision": "RUN"
   },
   "ai_correct": true,
-  "difficulty": 0.11,
-  "source_time_local": "2024-02-15 08:00:00"
+  "difficulty": 0.14,
+  "source_time_local": "2024-02-03 11:00:00"
  },
  {
-  "id": "H28",
-  "set": "S3",
+  "id": "H15",
+  "set": "S2",
   "site": "egypt",
   "site_name": "Shibin El Kom, Menofia",
   "country": "Egypt",
   "time_label": "15:00",
   "next_label": "16:00",
   "date_label": {
-   "en": "5 Apr",
-   "id": "5 Apr"
+   "en": "24 Feb",
+   "id": "24 Feb"
   },
   "history": {
    "hour": [
@@ -3153,111 +1645,2315 @@
     15
    ],
    "ghi": [
-    782.1,
-    771.88,
-    709.91,
-    737.44,
-    741.6,
-    474.72
+    602.38,
+    675.08,
+    715.67,
+    658.95,
+    575.38,
+    406.2
    ],
    "clr": [
-    869.4,
-    931.34,
-    929.87,
-    865.13,
-    741.6,
-    567.94
+    699.1,
+    774.9,
+    788.65,
+    731.53,
+    606.03,
+    426.45
    ],
    "h2": [
-    21.35,
-    21.13,
-    19.35,
-    20.48,
-    20.52,
-    12.79
+    15.82,
+    16.13,
+    19.65,
+    20.67,
+    18.22,
+    13.72
    ]
   },
   "now": {
-   "ghi": 474.72,
-   "cloud": 18.63,
-   "t2m": 24.1,
-   "ws10m": 4.42,
-   "rh2m": 66.67,
+   "ghi": 406.2,
+   "cloud": 21.9,
+   "t2m": 24.42,
+   "ws10m": 4.81,
+   "rh2m": 26.47,
    "precip": 0.0
   },
   "system": {
    "status": "RUN",
-   "h2_now": 12.79,
-   "p_kw": 673.71
+   "h2_now": 13.72,
+   "p_kw": 710.46
   },
   "next": {
-   "clr_ghi": 356.7,
-   "sun_elev": 22.3
+   "clr_ghi": 214.73,
+   "sun_elev": 15.85
   },
   "ai": {
-   "pred_h2": 7.52,
+   "pred_h2": 7.63,
+   "rec": "STANDBY",
+   "q10": 7.36,
+   "q90": 7.63,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 214.73,
+     "shap": -2.42
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -2.01
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -169.18,
+     "shap": -1.26
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 13.72,
+     "shap": 0.87
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.95,
+     "shap": 0.34
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 7.77,
+   "decision": "RUN"
+  },
+  "ai_correct": false,
+  "difficulty": 0.01,
+  "source_time_local": "2024-02-24 15:00:00"
+ },
+ {
+  "id": "H16",
+  "set": "S2",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "28 Mar",
+   "id": "28 Mar"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    479.88,
+    595.08,
+    639.03,
+    719.5,
+    701.38,
+    562.33
+   ],
+   "clr": [
+    693.45,
+    830.3,
+    898.25,
+    892.67,
+    812.92,
+    667.83
+   ],
+   "h2": [
+    10.78,
+    12.73,
+    14.07,
+    18.14,
+    16.94,
+    12.97
+   ]
+  },
+  "now": {
+   "ghi": 562.33,
+   "cloud": 87.07,
+   "t2m": 30.03,
+   "ws10m": 3.96,
+   "rh2m": 12.63,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 12.97,
+   "p_kw": 670.57
+  },
+  "next": {
+   "clr_ghi": 474.25,
+   "sun_elev": 33.75
+  },
+  "ai": {
+   "pred_h2": 9.49,
    "rec": "RUN",
-   "q10": 6.09,
-   "q90": 8.18,
-   "shap_base": 9.27,
+   "q10": 8.0,
+   "q90": 10.69,
+   "shap_base": 11.38,
    "shap": [
     {
      "feature": "hour",
      "label_id": "Jam dalam sehari",
      "label_en": "Time of day",
      "value": null,
-     "shap": -3.69
+     "shap": -1.69
     },
     {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 12.79,
-     "shap": 1.46
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -139.05,
+     "shap": -1.1
     },
     {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 18.63,
-     "shap": 1.46
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 33.75,
+     "shap": 0.37
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.84,
+     "shap": 0.32
     },
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 356.7,
-     "shap": -0.95
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 474.72,
-     "shap": 0.69
+     "value": 474.25,
+     "shap": -0.31
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 5.43,
+   "decision": "STANDBY"
+  },
+  "ai_correct": false,
+  "difficulty": 0.23,
+  "source_time_local": "2024-03-28 14:00:00"
+ },
+ {
+  "id": "H17",
+  "set": "S2",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "2 Apr",
+   "id": "2 Apr"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    473.35,
+    515.45,
+    547.53,
+    531.45,
+    564.15,
+    434.85
+   ],
+   "clr": [
+    720.38,
+    869.03,
+    940.65,
+    940.08,
+    856.0,
+    698.72
+   ],
+   "h2": [
+    10.45,
+    10.7,
+    10.57,
+    10.2,
+    11.24,
+    8.3
+   ]
+  },
+  "now": {
+   "ghi": 434.85,
+   "cloud": 93.28,
+   "t2m": 30.1,
+   "ws10m": 1.92,
+   "rh2m": 73.18,
+   "precip": 0.05
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 8.3,
+   "p_kw": 407.18
+  },
+  "next": {
+   "clr_ghi": 484.77,
+   "sun_elev": 35.4
+  },
+  "ai": {
+   "pred_h2": 6.18,
+   "rec": "STANDBY",
+   "q10": 5.14,
+   "q90": 7.15,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 8.3,
+     "shap": -2.41
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -129.3,
+     "shap": -1.26
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.62,
+     "shap": -0.7
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.46
+    },
+    {
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 35.4,
+     "shap": 0.39
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 7.11,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.2,
+  "source_time_local": "2024-04-02 14:00:00"
+ },
+ {
+  "id": "H18",
+  "set": "S2",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "2 Apr",
+   "id": "2 Apr"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    840.85,
+    925.12,
+    934.7,
+    846.78,
+    711.78,
+    525.28
+   ],
+   "clr": [
+    852.95,
+    938.0,
+    934.72,
+    859.3,
+    719.7,
+    528.9
+   ],
+   "h2": [
+    21.41,
+    23.36,
+    23.36,
+    21.7,
+    18.34,
+    14.0
+   ]
+  },
+  "now": {
+   "ghi": 525.28,
+   "cloud": 2.26,
+   "t2m": 32.55,
+   "ws10m": 6.27,
+   "rh2m": 18.95,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 14.0,
+   "p_kw": 731.92
+  },
+  "next": {
+   "clr_ghi": 305.92,
+   "sun_elev": 21.91
+  },
+  "ai": {
+   "pred_h2": 8.34,
+   "rec": "RUN",
+   "q10": 8.18,
+   "q90": 8.62,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -2.17
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 305.92,
+     "shap": -1.48
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -186.5,
+     "shap": -1.39
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 14.0,
+     "shap": 1.14
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.99,
+     "shap": 0.37
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 8.37,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.08,
+  "source_time_local": "2024-04-02 15:00:00"
+ },
+ {
+  "id": "H19",
+  "set": "S2",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "07:00",
+  "next_label": "08:00",
+  "date_label": {
+   "en": "20 May",
+   "id": "20 Mei"
+  },
+  "history": {
+   "hour": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ghi": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    31.4,
+    112.07
+   ],
+   "clr": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    52.78,
+    242.07
+   ],
+   "h2": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.09
+   ]
+  },
+  "now": {
+   "ghi": 112.07,
+   "cloud": 88.21,
+   "t2m": 27.87,
+   "ws10m": 4.89,
+   "rh2m": 80.29,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 4.09,
+   "p_kw": 195.52
+  },
+  "next": {
+   "clr_ghi": 454.33,
+   "sun_elev": 34.52
+  },
+  "ai": {
+   "pred_h2": 6.98,
+   "rec": "STANDBY",
+   "q10": 4.92,
+   "q90": 7.43,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 4.09,
+     "shap": -3.59
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.46,
+     "shap": -1.42
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": 80.67,
+     "shap": 0.94
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 454.33,
+     "shap": -0.5
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": 0.38
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 4.72,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.09,
+  "source_time_local": "2024-05-20 07:00:00"
+ },
+ {
+  "id": "H20",
+  "set": "S2",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "12:00",
+  "next_label": "13:00",
+  "date_label": {
+   "en": "22 May",
+   "id": "22 Mei"
+  },
+  "history": {
+   "hour": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ghi": [
+    215.07,
+    413.77,
+    576.53,
+    591.75,
+    593.67,
+    448.8
+   ],
+   "clr": [
+    225.7,
+    433.77,
+    614.55,
+    735.88,
+    743.05,
+    733.33
+   ],
+   "h2": [
+    6.43,
+    11.34,
+    13.96,
+    13.6,
+    11.61,
+    8.46
+   ]
+  },
+  "now": {
+   "ghi": 448.8,
+   "cloud": 92.61,
+   "t2m": 30.72,
+   "ws10m": 3.07,
+   "rh2m": 69.02,
+   "precip": 0.09
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 8.46,
+   "p_kw": 415.94
+  },
+  "next": {
+   "clr_ghi": 651.75,
+   "sun_elev": 53.6
+  },
+  "ai": {
+   "pred_h2": 7.38,
+   "rec": "STANDBY",
+   "q10": 6.39,
+   "q90": 9.42,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 8.46,
+     "shap": -2.49
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 651.75,
+     "shap": 1.24
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -144.87,
+     "shap": -1.13
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.61,
+     "shap": -0.9
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 66.64,
+     "shap": -0.31
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 7.35,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.04,
+  "source_time_local": "2024-05-22 12:00:00"
+ },
+ {
+  "id": "H21",
+  "set": "S2",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "13:00",
+  "next_label": "14:00",
+  "date_label": {
+   "en": "25 Sep",
+   "id": "25 Sep"
+  },
+  "history": {
+   "hour": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "ghi": [
+    502.1,
+    677.97,
+    770.03,
+    774.85,
+    729.97,
+    461.5
+   ],
+   "clr": [
+    514.03,
+    714.3,
+    855.85,
+    931.65,
+    913.92,
+    818.47
+   ],
+   "h2": [
+    11.92,
+    15.37,
+    16.32,
+    16.55,
+    14.82,
+    10.27
+   ]
+  },
+  "now": {
+   "ghi": 461.5,
+   "cloud": 75.12,
+   "t2m": 29.79,
+   "ws10m": 3.16,
+   "rh2m": 72.41,
+   "precip": 0.3
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 10.27,
+   "p_kw": 512.67
+  },
+  "next": {
+   "clr_ghi": 652.45,
+   "sun_elev": 48.31
+  },
+  "ai": {
+   "pred_h2": 7.23,
+   "rec": "STANDBY",
+   "q10": 5.57,
+   "q90": 9.6,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -268.47,
+     "shap": -1.47
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 10.27,
+     "shap": -1.41
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.56,
+     "shap": -1.17
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 652.45,
+     "shap": 1.05
+    },
+    {
+     "feature": "precip",
+     "label_id": "Curah hujan",
+     "label_en": "Rainfall",
+     "value": 0.3,
+     "shap": -0.41
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 9.62,
+   "decision": "RUN"
+  },
+  "ai_correct": false,
+  "difficulty": 0.06,
+  "source_time_local": "2024-09-25 13:00:00"
+ },
+ {
+  "id": "H22",
+  "set": "S2",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "29 Sep",
+   "id": "29 Sep"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    805.05,
+    864.42,
+    847.75,
+    760.65,
+    611.62,
+    416.08
+   ],
+   "clr": [
+    811.12,
+    867.78,
+    848.88,
+    761.6,
+    613.45,
+    418.12
+   ],
+   "h2": [
+    22.69,
+    23.36,
+    23.36,
+    21.6,
+    17.79,
+    12.82
+   ]
+  },
+  "now": {
+   "ghi": 416.08,
+   "cloud": 2.91,
+   "t2m": 34.71,
+   "ws10m": 6.5,
+   "rh2m": 24.75,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 12.82,
+   "p_kw": 665.25
+  },
+  "next": {
+   "clr_ghi": 198.35,
+   "sun_elev": 14.88
+  },
+  "ai": {
+   "pred_h2": 6.76,
+   "rec": "STANDBY",
+   "q10": 6.47,
+   "q90": 6.92,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 198.35,
+     "shap": -2.57
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -1.87
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -195.54,
+     "shap": -1.35
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 1.0,
+     "shap": 0.36
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 12.82,
+     "shap": 0.3
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 6.68,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.12,
+  "source_time_local": "2024-09-29 15:00:00"
+ },
+ {
+  "id": "H23",
+  "set": "S2",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "13 Nov",
+   "id": "13 Nov"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    477.85,
+    568.28,
+    604.4,
+    544.45,
+    509.48,
+    372.45
+   ],
+   "clr": [
+    529.03,
+    635.88,
+    676.15,
+    653.22,
+    565.7,
+    420.52
+   ],
+   "h2": [
+    17.6,
+    18.29,
+    19.08,
+    19.76,
+    19.65,
+    14.72
+   ]
+  },
+  "now": {
+   "ghi": 372.45,
+   "cloud": 71.81,
+   "t2m": 27.88,
+   "ws10m": 6.78,
+   "rh2m": 32.49,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 14.72,
+   "p_kw": 773.81
+  },
+  "next": {
+   "clr_ghi": 236.5,
+   "sun_elev": 16.42
+  },
+  "ai": {
+   "pred_h2": 9.39,
+   "rec": "RUN",
+   "q10": 7.82,
+   "q90": 9.7,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 236.5,
+     "shap": -2.07
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 14.72,
+     "shap": 1.84
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -1.52
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -137.03,
+     "shap": -1.15
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.89,
+     "shap": 0.29
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
   "truth": {
    "h2_next": 8.72,
    "decision": "RUN"
   },
   "ai_correct": true,
-  "difficulty": 0.14,
-  "source_time_local": "2024-04-05 15:00:00"
+  "difficulty": 0.22,
+  "source_time_local": "2024-11-13 14:00:00"
  },
  {
-  "id": "H29",
+  "id": "H24",
+  "set": "S2",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "13:00",
+  "next_label": "14:00",
+  "date_label": {
+   "en": "13 Dec",
+   "id": "13 Des"
+  },
+  "history": {
+   "hour": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "ghi": [
+    464.4,
+    532.85,
+    553.8,
+    639.2,
+    693.6,
+    541.08
+   ],
+   "clr": [
+    609.97,
+    796.85,
+    922.95,
+    960.85,
+    944.85,
+    862.55
+   ],
+   "h2": [
+    11.7,
+    10.67,
+    12.82,
+    13.2,
+    14.61,
+    11.22
+   ]
+  },
+  "now": {
+   "ghi": 541.08,
+   "cloud": 91.4,
+   "t2m": 30.03,
+   "ws10m": 4.93,
+   "rh2m": 71.94,
+   "precip": 0.13
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 11.22,
+   "p_kw": 563.18
+  },
+  "next": {
+   "clr_ghi": 714.45,
+   "sun_elev": 47.26
+  },
+  "ai": {
+   "pred_h2": 9.44,
+   "rec": "RUN",
+   "q10": 7.89,
+   "q90": 11.46,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 714.45,
+     "shap": 1.49
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -152.52,
+     "shap": -1.06
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 11.22,
+     "shap": -0.8
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.63,
+     "shap": -0.8
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.42
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 10.44,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.23,
+  "source_time_local": "2024-12-13 13:00:00"
+ },
+ {
+  "id": "H25",
   "set": "S3",
   "site": "egypt",
   "site_name": "Shibin El Kom, Menofia",
   "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "23 Mar",
+   "id": "23 Mar"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    827.65,
+    886.25,
+    844.53,
+    779.17,
+    616.55,
+    384.4
+   ],
+   "clr": [
+    860.12,
+    922.42,
+    921.4,
+    846.4,
+    706.53,
+    509.0
+   ],
+   "h2": [
+    22.23,
+    23.06,
+    22.32,
+    18.87,
+    15.82,
+    10.03
+   ]
+  },
+  "now": {
+   "ghi": 384.4,
+   "cloud": 90.13,
+   "t2m": 23.41,
+   "ws10m": 2.89,
+   "rh2m": 23.13,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 10.03,
+   "p_kw": 499.1
+  },
+  "next": {
+   "clr_ghi": 285.5,
+   "sun_elev": 20.51
+  },
+  "ai": {
+   "pred_h2": 6.12,
+   "rec": "STANDBY",
+   "q10": 5.36,
+   "q90": 6.52,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 10.03,
+     "shap": -1.7
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -232.15,
+     "shap": -1.47
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 285.5,
+     "shap": -1.25
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.95
+    },
+    {
+     "feature": "ghi_lag3",
+     "label_id": "Radiasi 3 jam lalu",
+     "label_en": "Radiation 3 hours ago",
+     "value": 844.53,
+     "shap": -0.3
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 6.82,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.2,
+  "source_time_local": "2024-03-23 15:00:00"
+ },
+ {
+  "id": "H26",
+  "set": "S3",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "07:00",
+  "next_label": "08:00",
+  "date_label": {
+   "en": "13 Apr",
+   "id": "13 Apr"
+  },
+  "history": {
+   "hour": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ghi": [
+    0.0,
+    0.0,
+    0.0,
+    6.97,
+    76.07,
+    198.48
+   ],
+   "clr": [
+    0.0,
+    0.0,
+    0.0,
+    7.9,
+    133.88,
+    350.6
+   ],
+   "h2": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    5.05
+   ]
+  },
+  "now": {
+   "ghi": 198.48,
+   "cloud": 98.32,
+   "t2m": 19.07,
+   "ws10m": 3.3,
+   "rh2m": 76.19,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 5.05,
+   "p_kw": 238.53
+  },
+  "next": {
+   "clr_ghi": 567.62,
+   "sun_elev": 37.58
+  },
+  "ai": {
+   "pred_h2": 7.62,
+   "rec": "STANDBY",
+   "q10": 6.55,
+   "q90": 8.85,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 5.05,
+     "shap": -3.9
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.57,
+     "shap": -1.29
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": 122.41,
+     "shap": 1.22
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 20.6,
+     "shap": -0.86
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 567.62,
+     "shap": 0.47
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 7.58,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.01,
+  "source_time_local": "2024-04-13 07:00:00"
+ },
+ {
+  "id": "H27",
+  "set": "S3",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "19 Apr",
+   "id": "19 Apr"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    561.25,
+    611.65,
+    584.4,
+    572.1,
+    510.92,
+    412.98
+   ],
+   "clr": [
+    692.08,
+    830.55,
+    896.78,
+    887.6,
+    809.03,
+    662.58
+   ],
+   "h2": [
+    11.93,
+    12.56,
+    10.83,
+    11.18,
+    10.53,
+    9.06
+   ]
+  },
+  "now": {
+   "ghi": 412.98,
+   "cloud": 99.27,
+   "t2m": 30.59,
+   "ws10m": 3.58,
+   "rh2m": 74.21,
+   "precip": 0.21
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 9.06,
+   "p_kw": 448.11
+  },
+  "next": {
+   "clr_ghi": 457.35,
+   "sun_elev": 32.91
+  },
+  "ai": {
+   "pred_h2": 5.63,
+   "rec": "STANDBY",
+   "q10": 4.7,
+   "q90": 7.01,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 9.06,
+     "shap": -2.11
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -97.94,
+     "shap": -1.19
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.62,
+     "shap": -0.54
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.41
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 33.7,
+     "shap": -0.37
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 5.81,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.27,
+  "source_time_local": "2024-04-19 14:00:00"
+ },
+ {
+  "id": "H28",
+  "set": "S3",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "10:00",
+  "next_label": "11:00",
+  "date_label": {
+   "en": "10 May",
+   "id": "10 Mei"
+  },
+  "history": {
+   "hour": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ghi": [
+    33.12,
+    162.15,
+    314.73,
+    489.75,
+    494.6,
+    330.6
+   ],
+   "clr": [
+    33.65,
+    190.55,
+    394.48,
+    601.95,
+    772.55,
+    891.75
+   ],
+   "h2": [
+    0.0,
+    4.22,
+    7.51,
+    11.3,
+    10.63,
+    6.99
+   ]
+  },
+  "now": {
+   "ghi": 330.6,
+   "cloud": 100.0,
+   "t2m": 36.06,
+   "ws10m": 8.28,
+   "rh2m": 7.15,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 6.99,
+   "p_kw": 340.09
+  },
+  "next": {
+   "clr_ghi": 937.28,
+   "sun_elev": 76.27
+  },
+  "ai": {
+   "pred_h2": 7.45,
+   "rec": "STANDBY",
+   "q10": 4.92,
+   "q90": 10.66,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 6.99,
+     "shap": -3.21
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 937.28,
+     "shap": 2.66
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.37,
+     "shap": -1.92
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -164.0,
+     "shap": -1.29
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 0.0,
+     "shap": -0.49
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 11.89,
+   "decision": "RUN"
+  },
+  "ai_correct": false,
+  "difficulty": 0.03,
+  "source_time_local": "2024-05-10 10:00:00"
+ },
+ {
+  "id": "H29",
+  "set": "S3",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "11:00",
+  "next_label": "12:00",
+  "date_label": {
+   "en": "23 May",
+   "id": "23 Mei"
+  },
+  "history": {
+   "hour": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ghi": [
+    38.53,
+    157.43,
+    313.9,
+    442.85,
+    459.92,
+    409.05
+   ],
+   "clr": [
+    41.67,
+    200.57,
+    394.88,
+    572.38,
+    701.62,
+    717.83
+   ],
+   "h2": [
+    0.0,
+    3.74,
+    7.12,
+    9.73,
+    8.45,
+    8.89
+   ]
+  },
+  "now": {
+   "ghi": 409.05,
+   "cloud": 99.07,
+   "t2m": 30.2,
+   "ws10m": 3.75,
+   "rh2m": 76.91,
+   "precip": 0.23
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 8.89,
+   "p_kw": 439.48
+  },
+  "next": {
+   "clr_ghi": 702.5,
+   "sun_elev": 61.34
+  },
+  "ai": {
+   "pred_h2": 8.01,
+   "rec": "RUN",
+   "q10": 5.96,
+   "q90": 9.5,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 8.89,
+     "shap": -2.23
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 702.5,
+     "shap": 1.47
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -50.87,
+     "shap": -1.01
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.57,
+     "shap": -1.01
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 34.57,
+     "shap": -0.41
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 7.43,
+   "decision": "STANDBY"
+  },
+  "ai_correct": false,
+  "difficulty": 0.04,
+  "source_time_local": "2024-05-23 11:00:00"
+ },
+ {
+  "id": "H30",
+  "set": "S3",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "14:00",
+  "next_label": "15:00",
+  "date_label": {
+   "en": "17 Jun",
+   "id": "17 Jun"
+  },
+  "history": {
+   "hour": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ghi": [
+    568.33,
+    629.1,
+    691.33,
+    654.12,
+    610.55,
+    440.0
+   ],
+   "clr": [
+    607.25,
+    736.0,
+    800.33,
+    795.62,
+    722.33,
+    583.4
+   ],
+   "h2": [
+    14.14,
+    15.41,
+    16.22,
+    15.21,
+    14.73,
+    11.68
+   ]
+  },
+  "now": {
+   "ghi": 440.0,
+   "cloud": 50.87,
+   "t2m": 30.49,
+   "ws10m": 2.44,
+   "rh2m": 70.35,
+   "precip": 0.03
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 11.68,
+   "p_kw": 598.5
+  },
+  "next": {
+   "clr_ghi": 398.33,
+   "sun_elev": 29.49
+  },
+  "ai": {
+   "pred_h2": 8.41,
+   "rec": "RUN",
+   "q10": 7.69,
+   "q90": 8.88,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -170.55,
+     "shap": -1.09
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.93
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 11.68,
+     "shap": -0.47
+    },
+    {
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 29.49,
+     "shap": 0.39
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 398.33,
+     "shap": -0.39
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 8.82,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.09,
+  "source_time_local": "2024-06-17 14:00:00"
+ },
+ {
+  "id": "H31",
+  "set": "S3",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "17 Jun",
+   "id": "17 Jun"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    960.72,
+    1016.6,
+    1015.33,
+    939.62,
+    805.88,
+    632.47
+   ],
+   "clr": [
+    967.72,
+    1022.67,
+    1016.0,
+    941.12,
+    806.7,
+    632.75
+   ],
+   "h2": [
+    20.66,
+    22.58,
+    22.76,
+    20.26,
+    16.91,
+    13.12
+   ]
+  },
+  "now": {
+   "ghi": 632.47,
+   "cloud": 0.57,
+   "t2m": 38.81,
+   "ws10m": 5.17,
+   "rh2m": 17.51,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 13.12,
+   "p_kw": 675.63
+  },
+  "next": {
+   "clr_ghi": 433.12,
+   "sun_elev": 29.69
+  },
+  "ai": {
+   "pred_h2": 8.54,
+   "rec": "RUN",
+   "q10": 8.14,
+   "q90": 8.66,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -1.94
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -173.41,
+     "shap": -1.32
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 433.12,
+     "shap": -0.78
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 13.12,
+     "shap": 0.36
+    },
+    {
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 29.69,
+     "shap": 0.35
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 8.47,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.11,
+  "source_time_local": "2024-06-17 15:00:00"
+ },
+ {
+  "id": "H32",
+  "set": "S3",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "29 Jul",
+   "id": "29 Jul"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    921.22,
+    989.12,
+    996.92,
+    931.3,
+    806.03,
+    628.6
+   ],
+   "clr": [
+    924.3,
+    997.78,
+    997.33,
+    934.72,
+    809.55,
+    634.5
+   ],
+   "h2": [
+    20.48,
+    22.43,
+    22.41,
+    20.59,
+    17.62,
+    13.79
+   ]
+  },
+  "now": {
+   "ghi": 628.6,
+   "cloud": 8.59,
+   "t2m": 40.29,
+   "ws10m": 4.53,
+   "rh2m": 16.56,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 13.79,
+   "p_kw": 716.25
+  },
+  "next": {
+   "clr_ghi": 426.02,
+   "sun_elev": 28.85
+  },
+  "ai": {
+   "pred_h2": 8.72,
+   "rec": "RUN",
+   "q10": 8.72,
+   "q90": 9.1,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -2.03
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -177.43,
+     "shap": -1.42
+    },
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 426.02,
+     "shap": -0.87
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 13.79,
+     "shap": 0.74
+    },
+    {
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 28.85,
+     "shap": 0.34
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 9.03,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.13,
+  "source_time_local": "2024-07-29 15:00:00"
+ },
+ {
+  "id": "H33",
+  "set": "S3",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
+  "time_label": "11:00",
+  "next_label": "12:00",
+  "date_label": {
+   "en": "9 Sep",
+   "id": "9 Sep"
+  },
+  "history": {
+   "hour": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ghi": [
+    66.57,
+    266.88,
+    492.98,
+    595.55,
+    593.25,
+    542.65
+   ],
+   "clr": [
+    72.45,
+    284.15,
+    516.95,
+    716.58,
+    855.8,
+    919.6
+   ],
+   "h2": [
+    0.0,
+    7.5,
+    12.02,
+    13.75,
+    12.96,
+    11.44
+   ]
+  },
+  "now": {
+   "ghi": 542.65,
+   "cloud": 88.87,
+   "t2m": 28.97,
+   "ws10m": 3.16,
+   "rh2m": 75.85,
+   "precip": 0.37
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 11.44,
+   "p_kw": 581.05
+  },
+  "next": {
+   "clr_ghi": 904.45,
+   "sun_elev": 74.87
+  },
+  "ai": {
+   "pred_h2": 9.89,
+   "rec": "RUN",
+   "q10": 7.46,
+   "q90": 11.35,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 904.45,
+     "shap": 2.39
+    },
+    {
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.59,
+     "shap": -1.11
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -50.6,
+     "shap": -0.87
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 11.44,
+     "shap": -0.74
+    },
+    {
+     "feature": "elev_next",
+     "label_id": "Tinggi matahari jam berikutnya",
+     "label_en": "Sun height next hour",
+     "value": 74.87,
+     "shap": -0.54
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 12.12,
+   "decision": "RUN"
+  },
+  "ai_correct": true,
+  "difficulty": 0.29,
+  "source_time_local": "2024-09-09 11:00:00"
+ },
+ {
+  "id": "H34",
+  "set": "S3",
+  "site": "egypt",
+  "site_name": "Shibin El Kom, Menofia",
+  "country": "Egypt",
+  "time_label": "15:00",
+  "next_label": "16:00",
+  "date_label": {
+   "en": "21 Sep",
+   "id": "21 Sep"
+  },
+  "history": {
+   "hour": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ghi": [
+    799.78,
+    838.15,
+    777.1,
+    626.3,
+    500.52,
+    352.0
+   ],
+   "clr": [
+    813.85,
+    864.3,
+    848.53,
+    765.65,
+    622.58,
+    434.1
+   ],
+   "h2": [
+    21.16,
+    22.56,
+    22.06,
+    16.98,
+    14.48,
+    10.5
+   ]
+  },
+  "now": {
+   "ghi": 352.0,
+   "cloud": 43.12,
+   "t2m": 34.72,
+   "ws10m": 6.78,
+   "rh2m": 29.07,
+   "precip": 0.0
+  },
+  "system": {
+   "status": "RUN",
+   "h2_now": 10.5,
+   "p_kw": 525.42
+  },
+  "next": {
+   "clr_ghi": 219.82,
+   "sun_elev": 17.12
+  },
+  "ai": {
+   "pred_h2": 5.58,
+   "rec": "STANDBY",
+   "q10": 5.35,
+   "q90": 5.73,
+   "shap_base": 11.38,
+   "shap": [
+    {
+     "feature": "clr_next",
+     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
+     "label_en": "Clear-sky radiation next hour",
+     "value": 219.82,
+     "shap": -2.08
+    },
+    {
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 10.5,
+     "shap": -1.73
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": -148.52,
+     "shap": -1.44
+    },
+    {
+     "feature": "hour",
+     "label_id": "Jam dalam sehari",
+     "label_en": "Time of day",
+     "value": null,
+     "shap": -0.96
+    },
+    {
+     "feature": "ghi_lag3",
+     "label_id": "Radiasi 3 jam lalu",
+     "label_en": "Radiation 3 hours ago",
+     "value": 777.1,
+     "shap": -0.25
+    }
+   ]
+  },
+  "threshold_h2": 7.69,
+  "truth": {
+   "h2_next": 5.65,
+   "decision": "STANDBY"
+  },
+  "ai_correct": true,
+  "difficulty": 0.27,
+  "source_time_local": "2024-09-21 15:00:00"
+ },
+ {
+  "id": "H35",
+  "set": "S3",
+  "site": "indonesia",
+  "site_name": "Jakarta",
+  "country": "Indonesia",
   "time_label": "09:00",
   "next_label": "10:00",
   "date_label": {
-   "en": "22 Apr",
-   "id": "22 Apr"
+   "en": "7 Dec",
+   "id": "7 Des"
   },
   "history": {
    "hour": [
@@ -3270,794 +3966,98 @@
    ],
    "ghi": [
     0.0,
-    0.5,
-    67.96,
-    128.81,
-    149.89,
-    308.58
+    4.15,
+    59.65,
+    143.45,
+    185.82,
+    235.32
    ],
    "clr": [
     0.0,
-    2.68,
-    206.0,
-    433.51,
-    638.01,
-    803.71
+    7.7,
+    154.7,
+    393.15,
+    620.2,
+    804.85
    ],
    "h2": [
     0.0,
     0.0,
-    0.89,
-    2.38,
-    2.97,
-    7.44
+    0.0,
+    3.73,
+    4.84,
+    5.6
    ]
   },
   "now": {
-   "ghi": 308.58,
-   "cloud": 92.11,
-   "t2m": 18.82,
-   "ws10m": 1.26,
-   "rh2m": 89.35,
-   "precip": 0.56
+   "ghi": 235.32,
+   "cloud": 100.0,
+   "t2m": 29.05,
+   "ws10m": 4.2,
+   "rh2m": 77.65,
+   "precip": 0.82
   },
   "system": {
    "status": "RUN",
-   "h2_now": 7.44,
-   "p_kw": 414.86
+   "h2_now": 5.6,
+   "p_kw": 267.03
   },
   "next": {
-   "clr_ghi": 918.85,
-   "sun_elev": 63.37
+   "clr_ghi": 929.62,
+   "sun_elev": 65.74
   },
   "ai": {
-   "pred_h2": 8.34,
-   "rec": "RUN",
+   "pred_h2": 6.26,
+   "rec": "STANDBY",
    "q10": 5.1,
-   "q90": 11.64,
-   "shap_base": 9.27,
+   "q90": 8.76,
+   "shap_base": 11.38,
    "shap": [
     {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 92.11,
-     "shap": -2.27
+     "feature": "h2_now",
+     "label_id": "Produksi H₂ saat ini",
+     "label_en": "Current H₂ production",
+     "value": 5.6,
+     "shap": -3.33
     },
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 918.85,
-     "shap": 1.73
+     "value": 929.62,
+     "shap": 2.34
     },
     {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 7.44,
-     "shap": -1.5
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.29,
+     "shap": -2.21
     },
     {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": 0.56
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 36.08,
+     "shap": -0.53
     },
     {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 308.58,
+     "feature": "precip",
+     "label_id": "Curah hujan",
+     "label_en": "Rainfall",
+     "value": 0.82,
      "shap": -0.51
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 6.57,
+   "h2_next": 5.94,
    "decision": "STANDBY"
-  },
-  "ai_correct": false,
-  "difficulty": 0.26,
-  "source_time_local": "2024-04-22 09:00:00"
- },
- {
-  "id": "H30",
-  "set": "S3",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "12:00",
-  "next_label": "13:00",
-  "date_label": {
-   "en": "28 Apr",
-   "id": "28 Apr"
-  },
-  "history": {
-   "hour": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "ghi": [
-    286.8,
-    353.29,
-    256.52,
-    358.68,
-    379.21,
-    243.15
-   ],
-   "clr": [
-    358.81,
-    589.68,
-    775.33,
-    902.32,
-    961.78,
-    949.6
-   ],
-   "h2": [
-    7.54,
-    9.1,
-    6.2,
-    9.05,
-    9.67,
-    5.77
-   ]
-  },
-  "now": {
-   "ghi": 243.15,
-   "cloud": 100.0,
-   "t2m": 25.07,
-   "ws10m": 5.54,
-   "rh2m": 72.69,
-   "precip": 0.15
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 5.77,
-   "p_kw": 336.4
-  },
-  "next": {
-   "clr_ghi": 866.63,
-   "sun_elev": 57.81
-  },
-  "ai": {
-   "pred_h2": 5.69,
-   "rec": "STANDBY",
-   "q10": 3.36,
-   "q90": 7.77,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 100.0,
-     "shap": -2.8
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 5.77,
-     "shap": -2.19
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 866.63,
-     "shap": 1.77
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 243.15,
-     "shap": -0.55
-    },
-    {
-     "feature": "elev_next",
-     "label_id": "Tinggi matahari jam berikutnya",
-     "label_en": "Sun height next hour",
-     "value": 57.81,
-     "shap": 0.28
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 4.48,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.14,
-  "source_time_local": "2024-04-28 12:00:00"
- },
- {
-  "id": "H31",
-  "set": "S3",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "13:00",
-  "next_label": "14:00",
-  "date_label": {
-   "en": "4 May",
-   "id": "4 Mei"
-  },
-  "history": {
-   "hour": [
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "ghi": [
-    302.89,
-    213.15,
-    453.77,
-    389.04,
-    264.2,
-    311.57
-   ],
-   "clr": [
-    668.9,
-    830.59,
-    942.29,
-    996.25,
-    988.76,
-    920.36
-   ],
-   "h2": [
-    6.91,
-    4.62,
-    11.3,
-    9.62,
-    5.84,
-    7.24
-   ]
-  },
-  "now": {
-   "ghi": 311.57,
-   "cloud": 91.09,
-   "t2m": 28.8,
-   "ws10m": 5.44,
-   "rh2m": 54.7,
-   "precip": 1.08
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 7.24,
-   "p_kw": 405.22
-  },
-  "next": {
-   "clr_ghi": 795.79,
-   "sun_elev": 51.41
-  },
-  "ai": {
-   "pred_h2": 6.11,
-   "rec": "STANDBY",
-   "q10": 3.9,
-   "q90": 8.99,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 91.09,
-     "shap": -1.87
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 7.24,
-     "shap": -1.76
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 795.79,
-     "shap": 1.55
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 311.57,
-     "shap": -0.52
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -0.44
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 4.71,
-   "decision": "STANDBY"
-  },
-  "ai_correct": true,
-  "difficulty": 0.07,
-  "source_time_local": "2024-05-04 13:00:00"
- },
- {
-  "id": "H32",
-  "set": "S3",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "15:00",
-  "next_label": "16:00",
-  "date_label": {
-   "en": "19 Jun",
-   "id": "19 Jun"
-  },
-  "history": {
-   "hour": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "ghi": [
-    964.43,
-    961.86,
-    1017.9,
-    942.41,
-    841.91,
-    680.63
-   ],
-   "clr": [
-    964.43,
-    1020.44,
-    1017.9,
-    956.99,
-    841.91,
-    680.63
-   ],
-   "h2": [
-    21.77,
-    21.47,
-    22.88,
-    20.39,
-    18.45,
-    14.14
-   ]
-  },
-  "now": {
-   "ghi": 680.63,
-   "cloud": 0.0,
-   "t2m": 33.15,
-   "ws10m": 5.12,
-   "rh2m": 74.09,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 14.14,
-   "p_kw": 742.56
-  },
-  "next": {
-   "clr_ghi": 484.46,
-   "sun_elev": 29.79
-  },
-  "ai": {
-   "pred_h2": 7.85,
-   "rec": "RUN",
-   "q10": 7.43,
-   "q90": 9.1,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -4.04
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 0.0,
-     "shap": 2.05
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 14.14,
-     "shap": 1.51
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 680.63,
-     "shap": 0.5
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 484.46,
-     "shap": -0.43
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 8.3,
-   "decision": "RUN"
   },
   "ai_correct": true,
   "difficulty": 0.19,
-  "source_time_local": "2024-06-19 15:00:00"
- },
- {
-  "id": "H33",
-  "set": "S3",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "14:00",
-  "next_label": "15:00",
-  "date_label": {
-   "en": "3 Jul",
-   "id": "3 Jul"
-  },
-  "history": {
-   "hour": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "ghi": [
-    351.2,
-    522.4,
-    502.94,
-    595.05,
-    412.42,
-    394.11
-   ],
-   "clr": [
-    698.13,
-    825.69,
-    889.88,
-    886.24,
-    815.02,
-    681.18
-   ],
-   "h2": [
-    8.99,
-    13.77,
-    13.27,
-    15.75,
-    10.85,
-    10.44
-   ]
-  },
-  "now": {
-   "ghi": 394.11,
-   "cloud": 54.73,
-   "t2m": 24.57,
-   "ws10m": 4.42,
-   "rh2m": 73.62,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 10.44,
-   "p_kw": 557.83
-  },
-  "next": {
-   "clr_ghi": 494.16,
-   "sun_elev": 30.38
-  },
-  "ai": {
-   "pred_h2": 6.86,
-   "rec": "RUN",
-   "q10": 5.59,
-   "q90": 8.97,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -1.73
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 10.44,
-     "shap": -0.49
-    },
-    {
-     "feature": "ghi_lag3",
-     "label_id": "Radiasi 3 jam lalu",
-     "label_en": "Radiation 3 hours ago",
-     "value": 502.94,
-     "shap": -0.24
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 394.11,
-     "shap": 0.19
-    },
-    {
-     "feature": "season",
-     "label_id": "Musim",
-     "label_en": "Season",
-     "value": null,
-     "shap": -0.15
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 7.54,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.04,
-  "source_time_local": "2024-07-03 14:00:00"
- },
- {
-  "id": "H34",
-  "set": "S3",
-  "site": "indonesia",
-  "site_name": "Jakarta",
-  "country": "Indonesia",
-  "time_label": "10:00",
-  "next_label": "11:00",
-  "date_label": {
-   "en": "16 Aug",
-   "id": "16 Agu"
-  },
-  "history": {
-   "hour": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "ghi": [
-    0.0,
-    32.53,
-    116.94,
-    239.47,
-    306.36,
-    235.21
-   ],
-   "clr": [
-    0.0,
-    76.86,
-    332.8,
-    568.51,
-    760.75,
-    895.48
-   ],
-   "h2": [
-    0.0,
-    0.0,
-    2.29,
-    5.73,
-    7.6,
-    5.51
-   ]
-  },
-  "now": {
-   "ghi": 235.21,
-   "cloud": 99.06,
-   "t2m": 24.69,
-   "ws10m": 2.58,
-   "rh2m": 77.51,
-   "precip": 0.9
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 5.51,
-   "p_kw": 323.96
-  },
-  "next": {
-   "clr_ghi": 963.28,
-   "sun_elev": 69.14
-  },
-  "ai": {
-   "pred_h2": 6.94,
-   "rec": "RUN",
-   "q10": 4.44,
-   "q90": 9.99,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 99.06,
-     "shap": -2.41
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 5.51,
-     "shap": -2.24
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 963.28,
-     "shap": 2.15
-    },
-    {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 235.21,
-     "shap": -0.57
-    },
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": 0.49
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 9.25,
-   "decision": "RUN"
-  },
-  "ai_correct": true,
-  "difficulty": 0.05,
-  "source_time_local": "2024-08-16 10:00:00"
- },
- {
-  "id": "H35",
-  "set": "S3",
-  "site": "egypt",
-  "site_name": "Shibin El Kom, Menofia",
-  "country": "Egypt",
-  "time_label": "15:00",
-  "next_label": "16:00",
-  "date_label": {
-   "en": "9 Sep",
-   "id": "9 Sep"
-  },
-  "history": {
-   "hour": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "ghi": [
-    765.96,
-    893.55,
-    891.11,
-    695.89,
-    566.99,
-    390.67
-   ],
-   "clr": [
-    867.35,
-    923.58,
-    916.11,
-    845.43,
-    716.44,
-    538.16
-   ],
-   "h2": [
-    21.25,
-    24.04,
-    23.72,
-    18.36,
-    15.28,
-    10.11
-   ]
-  },
-  "now": {
-   "ghi": 390.67,
-   "cloud": 31.75,
-   "t2m": 30.65,
-   "ws10m": 3.01,
-   "rh2m": 66.07,
-   "precip": 0.0
-  },
-  "system": {
-   "status": "RUN",
-   "h2_now": 10.11,
-   "p_kw": 542.33
-  },
-  "next": {
-   "clr_ghi": 323.59,
-   "sun_elev": 20.43
-  },
-  "ai": {
-   "pred_h2": 5.81,
-   "rec": "STANDBY",
-   "q10": 4.08,
-   "q90": 6.56,
-   "shap_base": 9.27,
-   "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -2.14
-    },
-    {
-     "feature": "clr_next",
-     "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
-     "label_en": "Clear-sky radiation next hour",
-     "value": 323.59,
-     "shap": -1.2
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 31.75,
-     "shap": 1.11
-    },
-    {
-     "feature": "h2_now",
-     "label_id": "Produksi H₂ saat ini",
-     "label_en": "Current H₂ production",
-     "value": 10.11,
-     "shap": -0.73
-    },
-    {
-     "feature": "ghi_lag3",
-     "label_id": "Radiasi 3 jam lalu",
-     "label_en": "Radiation 3 hours ago",
-     "value": 891.11,
-     "shap": -0.35
-    }
-   ]
-  },
-  "threshold_h2": 6.6,
-  "truth": {
-   "h2_next": 7.08,
-   "decision": "RUN"
-  },
-  "ai_correct": false,
-  "difficulty": 0.12,
-  "source_time_local": "2024-09-09 15:00:00"
+  "source_time_local": "2024-12-07 09:00:00"
  },
  {
   "id": "H36",
@@ -4065,114 +4065,114 @@
   "site": "indonesia",
   "site_name": "Jakarta",
   "country": "Indonesia",
-  "time_label": "14:00",
-  "next_label": "15:00",
+  "time_label": "09:00",
+  "next_label": "10:00",
   "date_label": {
-   "en": "23 Dec",
-   "id": "23 Des"
+   "en": "30 Dec",
+   "id": "30 Des"
   },
   "history": {
    "hour": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
    "ghi": [
-    345.15,
-    646.09,
-    740.56,
-    662.74,
-    567.04,
-    490.42
+    0.0,
+    0.0,
+    40.65,
+    82.35,
+    161.55,
+    253.7
    ],
    "clr": [
-    801.34,
-    923.26,
-    981.48,
-    971.95,
-    895.34,
-    756.95
+    0.0,
+    0.0,
+    122.43,
+    347.83,
+    579.08,
+    775.12
    ],
    "h2": [
-    8.45,
-    15.95,
-    18.44,
-    16.28,
-    14.0,
-    11.95
+    0.0,
+    0.0,
+    0.0,
+    2.08,
+    3.82,
+    5.73
    ]
   },
   "now": {
-   "ghi": 490.42,
-   "cloud": 46.67,
-   "t2m": 26.94,
-   "ws10m": 3.06,
-   "rh2m": 72.48,
-   "precip": 0.0
+   "ghi": 253.7,
+   "cloud": 99.19,
+   "t2m": 28.59,
+   "ws10m": 6.21,
+   "rh2m": 79.68,
+   "precip": 0.72
   },
   "system": {
    "status": "RUN",
-   "h2_now": 11.95,
-   "p_kw": 631.62
+   "h2_now": 5.73,
+   "p_kw": 274.05
   },
   "next": {
-   "clr_ghi": 566.45,
-   "sun_elev": 34.89
+   "clr_ghi": 912.5,
+   "sun_elev": 63.44
   },
   "ai": {
-   "pred_h2": 8.45,
-   "rec": "RUN",
-   "q10": 6.76,
-   "q90": 10.89,
-   "shap_base": 9.27,
+   "pred_h2": 7.2,
+   "rec": "STANDBY",
+   "q10": 5.73,
+   "q90": 8.84,
+   "shap_base": 11.38,
    "shap": [
-    {
-     "feature": "hour",
-     "label_id": "Jam dalam sehari",
-     "label_en": "Time of day",
-     "value": null,
-     "shap": -2.07
-    },
     {
      "feature": "h2_now",
      "label_id": "Produksi H₂ saat ini",
      "label_en": "Current H₂ production",
-     "value": 11.95,
-     "shap": 0.81
+     "value": 5.73,
+     "shap": -3.05
     },
     {
-     "feature": "ghi",
-     "label_id": "Radiasi matahari saat ini",
-     "label_en": "Current solar radiation",
-     "value": 490.42,
-     "shap": 0.45
-    },
-    {
-     "feature": "cloud",
-     "label_id": "Tutupan awan",
-     "label_en": "Cloud cover",
-     "value": 46.67,
-     "shap": 0.42
+     "feature": "csi",
+     "label_id": "Kecerahan langit saat ini",
+     "label_en": "Current sky clearness",
+     "value": 0.33,
+     "shap": -2.1
     },
     {
      "feature": "clr_next",
      "label_id": "Radiasi maksimum jam berikutnya (langit cerah)",
      "label_en": "Clear-sky radiation next hour",
-     "value": 566.45,
-     "shap": 0.38
+     "value": 912.5,
+     "shap": 2.03
+    },
+    {
+     "feature": "dni",
+     "label_id": "Sinar matahari langsung",
+     "label_en": "Direct sunlight",
+     "value": 17.46,
+     "shap": -0.84
+    },
+    {
+     "feature": "ghi_diff1",
+     "label_id": "Perubahan radiasi 1 jam terakhir",
+     "label_en": "Radiation change, last hour",
+     "value": 92.15,
+     "shap": 0.75
     }
    ]
   },
-  "threshold_h2": 6.6,
+  "threshold_h2": 7.69,
   "truth": {
-   "h2_next": 8.31,
+   "h2_next": 7.88,
    "decision": "RUN"
   },
-  "ai_correct": true,
-  "difficulty": 0.28,
-  "source_time_local": "2024-12-23 14:00:00"
+  "ai_correct": false,
+  "difficulty": 0.06,
+  "source_time_local": "2024-12-30 09:00:00"
  }
 ]
